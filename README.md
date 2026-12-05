@@ -2,7 +2,7 @@
 
 ![An animated banner cycling through games, music, creative tools, and useful ideas by DaCameraGirl](assets/showcase-banner.gif)
 
-**Hi, I'm Angela.** I like turning a “what if?” into something you can click, play, or share. This is my little corner of the internet for the things I've made. You don't need to know anything about code to enjoy it. Pick a card, tap **Live Project**, and have a look around.
+**DaCameraGirl Software Studios** brings together public software, games, AI engineering, creative tools and selected product pages in one searchable catalog. See [Catalog maintenance](docs/CATALOG.md) for registry updates, automated discovery and deployment details.
 
 ## Different minds. Same mission. 💜
 
@@ -52,13 +52,13 @@
 
 ## About this little website
 
-The showcase is a single responsive page. Its big cards show real project screenshots where available, with short descriptions and a direct route to the live experience. It is simple to explore on a phone or a computer. Any illustrated card is clearly a preview, not a captured app screen.
+The site is responsive and provides search, category and status filters, featured work, and a dedicated page for each product. Approved screenshots are labeled by their actual project; cards without approved imagery use an explicitly illustrated identity. Progress is displayed only when verified milestones or a labeled owner estimate have been recorded.
 
 Some projects run on free hosting and may need a moment to wake up after they've been idle. If a page takes a little while on the first visit, give it a beat and try again.
 
 ## For the curious: how this site is made
 
-This repository contains the complete source for the showcase: `index.html`, `styles.css`, `favicon.svg`, the animated banner, and project screenshots in `assets/`. `make_banner.py` is the source for the GIF. There is no framework, build step, account, or tracking script in the showcase. The projects it links to are independent websites.
+This repository contains the static website, its public catalog, project registry and sync script. There is no browser-side GitHub credential, framework, build step, account or tracking script. The projects it links to are independent websites.
 
 To see it locally, open `index.html` in a browser. You can also run `python3 -m http.server 8000` in this folder and open `http://localhost:8000`.
 

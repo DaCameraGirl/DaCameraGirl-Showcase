@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "categories": ["Artificial intelligence and agentic engineering", "Developer tools and DevOps", "Games and interactive entertainment", "Mobile applications", "Cybersecurity", "Business and productivity", "Educational applications", "Data analytics", "3D modeling and cinematic production", "Media and creative applications", "Research and experimental technology"],
+  "excludedRepositories": {
+    "andys-woodworks": "Client or third-party business",
+    "AdamSinAndSaintProtocol": "Sensitive personal finance project",
+    "agent-platform": "Internal agent infrastructure",
+    "BOB_SHELL_ANALYSIS": "Internal analysis",
+    "cheetahcloud-smoke-test": "Internal test",
+    "family-photo-album": "Personal",
+    "groks-work": "Internal work repository",
+    "Jaxons_Potty_Time": "Personal",
+    "links": "Internal utility",
+    "openclaw-saturday-repo": "Test repository",
+    "shawns-pressure-washing": "Client or third-party business",
+    "telemetry-flag-adapter": "Internal infrastructure",
+    "whoop-dashboard": "Personal health data",
+    "whoop-quest": "Personal health data",
+    "whoop-stats-06282026": "Personal health data",
+    "workspace-backup": "Backup infrastructure",
+    "DaCameraGirl-Showcase": "This website",
+    "dacameragirl.github.io": "Hosting repository"
+  },
+  "groups": {
+    "Compass-Ultra-AI-Dev-Ops": "Compass-Ultra",
+    "Compass-Ultra-Web-Intel": "Compass-Ultra",
+    "Chases_Parody_GTA_Haunt_After_Dark_Preview": "Chases_Parody_GTA_Haunt",
+    "Chases_Halloween_Heat_Realism": "Chases_Parody_GTA_Haunt",
+    "haunt-city-halloween-heat": "Chases_Parody_GTA_Haunt",
+    "RetroArcade-3D-Preview": "RetroArcade",
+    "passport-solitaire-world-tour": "passport-solitaire",
+    "photo-to-glb-auto": "GLB_FACTORY"
+  },
+  "projects": {
+    "Spades-Online-Showcase": {"title":"Spades Online","description":"Bring friends and family together around an online Spades table, even from different places.","category":"Games and interactive entertainment","featured":true,"previewUrl":"https://spades-online.onrender.com/","media":[{"type":"image","src":"assets/spades-screenshot.jpg","alt":"Spades Online lobby with tables for friends to join","approved":true}],"sourceUrl":"https://github.com/DaCameraGirl/Spades-Online-Showcase"},
+    "GLB_FACTORY": {"title":"GLB Factory","description":"Explore photo-based 3D creation and creature experiments in a browser workspace.","category":"3D modeling and cinematic production","featured":true,"previewUrl":"https://dacameragirl.github.io/GLB_FACTORY/","media":[{"type":"image","src":"assets/glb-screenshot.jpg","alt":"GLB Factory interface with 3D creatures and photo tools","approved":true}]},
+    "Chases_Parody_GTA_Haunt": {"title":"Chase's Parody GTA Haunt","description":"Explore a stormy Halloween neighborhood and make your way back to safety.","category":"Games and interactive entertainment","featured":true,"previewUrl":"https://dacameragirl.github.io/Chases_Parody_GTA_Haunt/","media":[{"type":"image","src":"assets/haunt-screenshot.jpg","alt":"Chase's Parody GTA Haunt game scene","approved":true}]},
+    "Bettin2Win": {"title":"Bettin2Win","description":"A beginner-friendly guide to understanding sports odds and possible payouts.","category":"Educational applications","featured":true,"previewUrl":"https://dacameragirl.github.io/Bettin2Win/","media":[{"type":"image","src":"assets/bettin-live-screenshot.jpg","alt":"Bettin2Win guide and sample football odds board","approved":true}]},
+    "Compass-Ultra": {"title":"Compass Ultra","description":"Release intelligence for comparing software changes and assessing deployment risk.","category":"Developer tools and DevOps","featured":true,"previewUrl":"https://www.compassultra.com/"},
+    "RetroArcade": {"title":"RetroArcade 3D","category":"Games and interactive entertainment","featured":true,"previewUrl":"https://dacameragirl.github.io/RetroArcade/"},
+    "Magic-Music-Maker-Showcase": {"title":"Magic Music Maker","category":"Media and creative applications","featured":true},
+    "floating-panda-dream": {"title":"Floating Panda Dream","category":"Games and interactive entertainment","featured":true},
+    "Folly-Beach-Flow": {"title":"Folly Beach Flow","category":"Mobile applications","featured":true},
+    "SharkToothFinder": {"title":"Shark Tooth Finder","category":"Mobile applications","featured":true},
+    "passport-solitaire": {"title":"Passport Solitaire","category":"Games and interactive entertainment","featured":true},
+    "my-Job_Assistant": {"title":"My Job Assistant","category":"Business and productivity","featured":true},
+    "PredictaOps-Pro-Showcase": {"title":"PredictaOps Pro","category":"Data analytics","featured":true},
+    "vibe-coding-platform": {"title":"Vibe Coding Platform","category":"Developer tools and DevOps","featured":true}
+  },
+  "curatedProducts": [
+    {"id":"music-mash-lab","title":"Music Mash Lab","description":"Mix musical styles, sounds and moods to explore new track ideas.","category":"Media and creative applications","previewUrl":"https://music-mash-lab.onrender.com/","media":[{"type":"image","src":"assets/music-screenshot.jpg","alt":"Music Mash Lab home screen inviting visitors to make a song","approved":true}]},
+    {"id":"cheetahlab","title":"CheetahLab","category":"Artificial intelligence and agentic engineering"},
+    {"id":"cheetahcloud","title":"CheetahCloud","category":"Artificial intelligence and agentic engineering"},
+    {"id":"cheetah-chat","title":"Cheetah Chat","category":"Artificial intelligence and agentic engineering"},
+    {"id":"cheetah-redteam","title":"Cheetah AI RedTeam Lab","category":"Cybersecurity"},
+    {"id":"blender-academy","title":"Blender Academy","category":"Educational applications"},
+    {"id":"primal-kingdom","title":"Primal Kingdom","category":"Games and interactive entertainment"},
+    {"id":"reporoulette-studio","title":"RepoRoulette Studio","category":"Media and creative applications"},
+    {"id":"signal-harbor","title":"Signal Harbor","category":"Data analytics"}
+  ]
+}
