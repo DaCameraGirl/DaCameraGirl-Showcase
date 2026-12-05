@@ -83,7 +83,7 @@ const products = [...groups].map(([id, members]) => {
     id: slug(id), title: override.title || formatName(id), description: override.description || repo.description || 'Public project; editorial description pending.',
     category: override.category || classify(repo), status: override.status || (repo.archived ? 'Archived' : null), featured: !!override.featured,
     sourceUrl: safeUrl(override.sourceUrl || repo.html_url), previewUrl: safeUrl(override.previewUrl),
-    repositories: members.map(m => m.name), stack: override.stack || [], milestones, progress, ownerEstimatePercent: estimate,
+    repositories: members.map(m => m.name), stack: override.stack || (repo.language ? [repo.language] : []), milestones, progress, ownerEstimatePercent: estimate,
     lastMeaningfulUpdate: override.lastMeaningfulUpdate || null, media: (override.media || []).filter(m => m.approved === true && m.type === 'image' && (m.src.startsWith('assets/') || safeUrl(m.src))),
     videoUrl: safeUrl(override.videoUrl), visibility: 'public'
   };

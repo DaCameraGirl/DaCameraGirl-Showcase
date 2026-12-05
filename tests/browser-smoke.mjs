@@ -43,8 +43,8 @@ try {
   for (const width of [390,768,1440]) {
     await send('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width===390});
     await send('Page.navigate',{url:site}); await ready();
-    const metrics=await evaluate('({width:innerWidth,scroll:document.documentElement.scrollWidth,cards:document.querySelectorAll("#directory .studio-card").length})');
-    assert.equal(metrics.width,width); assert.ok(metrics.scroll<=metrics.width+1,`Horizontal overflow at ${width}: ${metrics.scroll}`); assert.equal(metrics.cards,expectedCount);
+    const metrics=await evaluate('({width:innerWidth,scroll:document.documentElement.scrollWidth,cards:document.querySelectorAll("#directory .studio-card").length,sections:["games","ai","mobile","assets"].every(id=>document.querySelector(`#${id} .studio-card`))})');
+    assert.equal(metrics.width,width); assert.ok(metrics.scroll<=metrics.width+1,`Horizontal overflow at ${width}: ${metrics.scroll}`); assert.equal(metrics.cards,expectedCount); assert.ok(metrics.sections,'Discipline sections');
   }
   const filtered=await evaluate('document.querySelector(".studio-filters input").value="Spades Online";document.querySelector(".studio-filters input").dispatchEvent(new Event("input"));document.querySelectorAll("#directory .studio-card").length');
   assert.equal(filtered,1,'Search filter');
