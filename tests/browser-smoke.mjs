@@ -16,7 +16,7 @@ const server = createServer(async (req,res) => {
   catch { res.writeHead(404).end(); }
 });
 await new Promise(resolve => server.listen(0,'127.0.0.1',resolve));
-const site = `http://127.0.0.1:${server.address().port}`;
+const site = process.env.SITE_URL || `http://127.0.0.1:${server.address().port}`;
 const profile = await mkdtemp(join(tmpdir(),'studio-browser-'));
 const browserBin = process.env.BROWSER_BIN || (process.platform === 'win32' ? 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe' : 'google-chrome');
 const debugPort = 9223;
