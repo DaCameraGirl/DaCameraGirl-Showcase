@@ -46,6 +46,18 @@ try {
     const metrics=await evaluate('({width:innerWidth,scroll:document.documentElement.scrollWidth,cards:document.querySelectorAll("#directory .studio-card").length,sections:["games","ai","mobile","assets"].every(id=>document.querySelector(`#${id} .studio-card`))})');
     assert.equal(metrics.width,width); assert.ok(metrics.scroll<=metrics.width+1,`Horizontal overflow at ${width}: ${metrics.scroll}`); assert.equal(metrics.cards,expectedCount); assert.ok(metrics.sections,'Discipline sections');
   }
+  for (let n=0;n<30 && await evaluate('document.querySelector("#video-showcase").hidden');n++) await delay(100);
+  assert.equal(await evaluate('document.querySelector("#video-showcase").hidden'), false);
+  assert.equal(await evaluate(`(() => {
+    const showcase = document.querySelector('#video-showcase');
+    showcase.querySelector('[data-rotation]').click();
+    const initial = showcase.querySelector('[data-open]').href;
+    showcase.querySelector('[data-next]').click();
+    const next = showcase.querySelector('[data-open]').href;
+    showcase.querySelector('[data-prev]').click();
+    return initial !== next && showcase.querySelector('[data-open]').href === initial &&
+      !showcase.querySelector('iframe');
+  })()`), true, 'Showcase navigation and visitor-gated playback');
   const filtered=await evaluate('document.querySelector(".studio-filters input").value="Spades Online";document.querySelector(".studio-filters input").dispatchEvent(new Event("input"));document.querySelectorAll("#directory .studio-card").length');
   assert.equal(filtered,1,'Search filter');
   const category=await evaluate('document.querySelector(".studio-filters select").value="Games and interactive entertainment";document.querySelector(".studio-filters input").value="";document.querySelector(".studio-filters select").dispatchEvent(new Event("input"));[...document.querySelectorAll("#directory .studio-category")].every(n=>n.textContent==="Games and interactive entertainment")');

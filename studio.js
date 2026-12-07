@@ -50,7 +50,7 @@ function detail(product) {
   columns.append(timeline); main.append(columns); document.title = `${product.title} — DaCameraGirl Software Studios`;
 }
 function home() {
-  const main = $('main'); main.className = ''; main.replaceChildren();
+  const main = $('main'); const showcase = $('#video-showcase'); main.className = ''; main.replaceChildren();
   const hero = el('section', 'hero wrap studio-hero');
   const copy = el('div', 'hero-copy'); copy.append(el('p', 'eyebrow', '✦ SOFTWARE, PLAY AND POSSIBILITY'));
   const heading = el('h1'); heading.append(document.createTextNode('Made to '), el('em', '', 'explore.'), el('br'), document.createTextNode('Built to work.'));
@@ -76,8 +76,11 @@ function home() {
   const engineering = section('ENGINEERING PORTFOLIO', 'From prototype to public product.', 'engineering'); engineering.append(el('p','studio-lede','The studio works across browser applications, games, AI systems, development tools, data products and visual production. Progress is shown only when milestones have been verified.'));
   const updates = catalog.products.filter(p=>p.lastMeaningfulUpdate); const news = el('div','studio-news'); news.append(el('h3','','What’s New')); if (updates.length) updates.slice(0,5).forEach(p=>{const line=el('p');line.append(link(p.title,detailHref(p)),document.createTextNode(` — ${p.lastMeaningfulUpdate}`));news.append(line);}); else news.append(el('p','','Verified development updates will appear here as project owners add them to the registry.')); engineering.append(news); main.append(engineering);
   const gallery = section('ON SCREEN', 'Watch the work.', 'video-gallery'); const videos = catalog.products.filter(p=>p.videoUrl); const videoGrid = el('div','studio-grid'); videoGrid.append(...(videos.length ? videos.map(card) : [el('p','','Approved demonstration videos will appear here when available.')])); gallery.append(videoGrid); main.append(gallery);
+  if (showcase) main.append(showcase);
   const contact = section('LET’S BUILD','Have a project in mind?','contact'); contact.classList.add('studio-contact'); contact.append(el('p','','Explore the studio’s public profile for current contact options and collaboration details.'),link('View contact options ↗','https://github.com/DaCameraGirl','hero-button')); main.append(contact);
+  const watch = $('[data-watch-link]');
   $('header nav').replaceChildren(link('Projects','#directory'),link('Engineering','#engineering'),link('Contact','#contact'));
+  if (watch) $('header nav').append(watch);
   const themeButton = el('button','theme-button','☀'); themeButton.type='button'; themeButton.setAttribute('aria-label','Switch theme'); $('header nav').append(themeButton);
   const applyTheme = value => {document.documentElement.dataset.theme=value;themeButton.textContent=value==='dark'?'☀':'☾';localStorage.setItem('studio-theme',value);}; applyTheme(localStorage.getItem('studio-theme')||'dark'); themeButton.onclick=()=>applyTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
 }

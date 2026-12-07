@@ -1,0 +1,40 @@
+[
+  {
+    "id": "7716348796078132494",
+    "project": "Primal Kingdom",
+    "title": "The Crimson Awakening",
+    "description": "An ember-lit cinematic preview of the original gorilla character, rendered in Blender.",
+    "publishedAt": "2026-12-07T00:24:17.541Z"
+  },
+  {
+    "id": "7716344689477143821",
+    "project": "RetroArcade 3D",
+    "title": "Grand Resort tour",
+    "description": "Explore the 3D resort, its playable arcade cabinets, and the Grand Casino floor.",
+    "launch": "https://dacameragirl.github.io/RetroArcade/arcade/",
+    "publishedAt": "2026-12-07T00:00:20.041Z"
+  },
+  {
+    "id": "7716344472061185294",
+    "project": "Marisela’s Market",
+    "title": "Built in one afternoon",
+    "description": "A guest walkthrough of weekly meal planning, pantry organization, and grocery lists.",
+    "launch": "https://mariselas-market-review.netlify.app/",
+    "publishedAt": "2026-12-06T23:58:35.746Z"
+  },
+  {
+    "id": "7715190893715721485",
+    "project": "GLB Factory",
+    "title": "Bubble Punch",
+    "description": "An original mantis shrimp mascot moves through five Blender animation transitions.",
+    "publishedAt": "2026-12-03T21:21:15.000Z"
+  },
+  {
+    "id": "7714528356250799374",
+    "project": "Compass Ultra",
+    "title": "Run an AI release risk check",
+    "description": "Review deployment risk and compare release snapshots in the demo workspace.",
+    "launch": "https://www.compassultra.com/app?demo=true",
+    "publishedAt": "2026-12-02T02:32:05.737Z"
+  }
+]
