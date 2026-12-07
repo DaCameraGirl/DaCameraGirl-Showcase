@@ -12,12 +12,15 @@ if (showcaseSection) {
   const play = section.querySelector('[data-play]');
   const frame = section.querySelector('[data-player]');
   const rotation = section.querySelector('[data-rotation]');
+  const sound = section.querySelector('[data-sound]');
   const position = section.querySelector('[data-position]');
   let entries = [];
   let index = 0;
   let autoplay = false;
+  let muted = true;
   let rotating = !reduceMotion.matches;
   let player;
+  const played = new Set();
 
   function render() {
     const video = entries[index];
@@ -34,13 +37,16 @@ if (showcaseSection) {
     player?.remove();
     player = null;
     play.hidden = autoplay;
+    sound.hidden = !autoplay;
+    sound.textContent = muted ? 'Enable sound' : 'Mute sound';
     if (!autoplay) return;
+    played.add(video.id);
     player = document.createElement('iframe');
     player.title = `${video.project} · ${video.title}`;
     player.allow = 'autoplay; fullscreen';
     player.allowFullscreen = true;
     player.referrerPolicy = 'strict-origin-when-cross-origin';
-    player.src = `${tiktok}/player/v1/${video.id}?autoplay=1&force_muted=1&rel=0`;
+    player.src = `${tiktok}/player/v1/${video.id}?autoplay=1&force_muted=${Number(muted)}&rel=0`;
     frame.append(player);
   }
 
@@ -52,7 +58,12 @@ if (showcaseSection) {
   section.querySelector('[data-prev]').addEventListener('click', () => move(-1));
   section.querySelector('[data-next]').addEventListener('click', () => move(1));
   play.addEventListener('click', () => {
+    played.clear();
     autoplay = true;
+    render();
+  });
+  sound.addEventListener('click', () => {
+    muted = !muted;
     render();
   });
   rotation.addEventListener('click', () => {
@@ -65,11 +76,20 @@ if (showcaseSection) {
       rotation.textContent = 'Resume rotation';
     }
   });
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) player?.contentWindow.postMessage({ type: 'pause', 'x-tiktok-player': true }, tiktok);
+  });
   window.addEventListener('message', event => {
     if (event.origin !== tiktok || event.source !== player?.contentWindow || !event.data?.['x-tiktok-player']) return;
     if (event.data.type === 'onStateChange' && event.data.value === 0 && rotating &&
         entries.length > 1 && !document.hidden && section.getBoundingClientRect().top < window.innerHeight &&
-        section.getBoundingClientRect().bottom > 0) move(1);
+        section.getBoundingClientRect().bottom > 0) {
+      if (played.size === entries.length) {
+        autoplay = false;
+        muted = true;
+      }
+      move(1);
+    }
   });
   setInterval(() => {
     if (!autoplay && rotating && entries.length > 1 && !document.hidden &&

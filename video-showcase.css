@@ -26,6 +26,9 @@
   border: 1px solid #9389ad;
   border-radius: .6rem;
   padding: .55rem .8rem;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
   background: #262038;
   color: #fff;
   font: inherit;

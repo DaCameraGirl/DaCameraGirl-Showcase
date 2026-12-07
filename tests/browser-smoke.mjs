@@ -58,6 +58,15 @@ try {
     return initial !== next && showcase.querySelector('[data-open]').href === initial &&
       !showcase.querySelector('iframe');
   })()`), true, 'Showcase navigation and visitor-gated playback');
+  await send('Network.enable');
+  await send('Network.setBlockedURLs', { urls: ['https://www.tiktok.com/player/*'] });
+  assert.equal(await evaluate(`(() => {
+    document.querySelector('[data-play]').click();
+    const player = document.querySelector('#video-showcase iframe');
+    const src = new URL(player.src);
+    return src.origin === 'https://www.tiktok.com' && src.pathname.startsWith('/player/v1/') &&
+      src.searchParams.get('autoplay') === '1' && src.searchParams.get('force_muted') === '1';
+  })()`), true, 'Visitor playback uses muted TikTok embed');
   const filtered=await evaluate('document.querySelector(".studio-filters input").value="Spades Online";document.querySelector(".studio-filters input").dispatchEvent(new Event("input"));document.querySelectorAll("#directory .studio-card").length');
   assert.equal(filtered,1,'Search filter');
   const category=await evaluate('document.querySelector(".studio-filters select").value="Games and interactive entertainment";document.querySelector(".studio-filters input").value="";document.querySelector(".studio-filters select").dispatchEvent(new Event("input"));[...document.querySelectorAll("#directory .studio-category")].every(n=>n.textContent==="Games and interactive entertainment")');
