@@ -1,34 +1,43 @@
 name: Catalog and site checks
 on:
   push:
-    branches: [main]
+    branches: [main, 'review/**']
   pull_request:
   workflow_dispatch:
   schedule:
     - cron: '17 9 * * *'
 permissions:
-  contents: write
+  contents: read
+concurrency:
+  group: studio-catalog-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   catalog:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
       - name: Refresh public repository catalog
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/sync-catalog.mjs
+      - name: Install accessibility audit
+        run: npm install --prefix "${{ runner.temp }}/studio-qa" --no-package-lock --no-save axe-core@4.11.1
       - name: Check JavaScript and catalog
+        env:
+          AXE_SCRIPT: ${{ runner.temp }}/studio-qa/node_modules/axe-core/axe.min.js
         run: |
           node --check studio.js
           node --check scripts/sync-catalog.mjs
           node --test tests/catalog.test.mjs
           node tests/browser-smoke.mjs
       - name: Commit changed catalog
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
         run: |
           if ! git diff --quiet -- catalog/catalog.json; then
             git config user.name "github-actions[bot]"

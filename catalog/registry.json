@@ -1,6 +1,18 @@
 {
   "schemaVersion": 1,
-  "categories": ["Artificial intelligence and agentic engineering", "Developer tools and DevOps", "Games and interactive entertainment", "Mobile applications", "Cybersecurity", "Business and productivity", "Educational applications", "Data analytics", "3D modeling and cinematic production", "Media and creative applications", "Research and experimental technology"],
+  "categories": [
+    "Artificial intelligence and agentic engineering",
+    "Developer tools and DevOps",
+    "Games and interactive entertainment",
+    "Mobile applications",
+    "Cybersecurity",
+    "Business and productivity",
+    "Educational applications",
+    "Data analytics",
+    "3D modeling and cinematic production",
+    "Media and creative applications",
+    "Research and experimental technology"
+  ],
   "excludedRepositories": {
     "andys-woodworks": "Client or third-party business",
     "AdamSinAndSaintProtocol": "Sensitive personal finance project",
@@ -19,7 +31,8 @@
     "whoop-stats-06282026": "Personal health data",
     "workspace-backup": "Backup infrastructure",
     "DaCameraGirl-Showcase": "This website",
-    "dacameragirl.github.io": "Hosting repository"
+    "dacameragirl.github.io": "Hosting repository",
+    "Spades-Online-Showcase": "Owner removed from the studio review"
   },
   "groups": {
     "Compass-Ultra-AI-Dev-Ops": "Compass-Ultra",
@@ -32,30 +45,1387 @@
     "photo-to-glb-auto": "GLB_FACTORY"
   },
   "projects": {
-    "Spades-Online-Showcase": {"title":"Spades Online","description":"Bring friends and family together around an online Spades table, even from different places.","category":"Games and interactive entertainment","featured":true,"previewUrl":"https://spades-online.onrender.com/","media":[{"type":"image","src":"assets/spades-screenshot.jpg","alt":"Spades Online lobby with tables for friends to join","approved":true}],"sourceUrl":"https://github.com/DaCameraGirl/Spades-Online-Showcase"},
-    "GLB_FACTORY": {"title":"GLB Factory","description":"Explore photo-based 3D creation and creature experiments in a browser workspace.","category":"3D modeling and cinematic production","featured":true,"previewUrl":"https://dacameragirl.github.io/GLB_FACTORY/","media":[{"type":"image","src":"assets/glb-screenshot.jpg","alt":"GLB Factory interface with 3D creatures and photo tools","approved":true}]},
-    "Chases_Parody_GTA_Haunt": {"title":"Chase's Parody GTA Haunt","description":"Explore a stormy Halloween neighborhood and make your way back to safety.","category":"Games and interactive entertainment","featured":true,"previewUrl":"https://dacameragirl.github.io/Chases_Parody_GTA_Haunt/","media":[{"type":"image","src":"assets/haunt-screenshot.jpg","alt":"Chase's Parody GTA Haunt game scene","approved":true}]},
-    "Bettin2Win": {"title":"Bettin2Win","description":"A beginner-friendly guide to understanding sports odds and possible payouts.","category":"Educational applications","featured":true,"previewUrl":"https://dacameragirl.github.io/Bettin2Win/","media":[{"type":"image","src":"assets/bettin-live-screenshot.jpg","alt":"Bettin2Win guide and sample football odds board","approved":true}]},
-    "Compass-Ultra": {"title":"Compass Ultra","description":"Release intelligence for comparing software changes and assessing deployment risk.","category":"Developer tools and DevOps","featured":true,"previewUrl":"https://www.compassultra.com/"},
-    "RetroArcade": {"title":"RetroArcade 3D","category":"Games and interactive entertainment","featured":true,"previewUrl":"https://dacameragirl.github.io/RetroArcade/"},
-    "Magic-Music-Maker-Showcase": {"title":"Magic Music Maker","category":"Media and creative applications","featured":true},
-    "floating-panda-dream": {"title":"Floating Panda Dream","category":"Games and interactive entertainment","featured":true},
-    "Folly-Beach-Flow": {"title":"Folly Beach Flow","category":"Mobile applications","featured":true},
-    "SharkToothFinder": {"title":"Shark Tooth Finder","category":"Mobile applications","featured":true},
-    "passport-solitaire": {"title":"Passport Solitaire","category":"Games and interactive entertainment","featured":true},
-    "my-Job_Assistant": {"title":"My Job Assistant","category":"Business and productivity","featured":true},
-    "PredictaOps-Pro-Showcase": {"title":"PredictaOps Pro","category":"Data analytics","featured":true},
-    "vibe-coding-platform": {"title":"Vibe Coding Platform","category":"Developer tools and DevOps","featured":true}
+    "Bettin2Win": {
+      "title": "Bettin2Win",
+      "description": "Learn how to read sports odds and calculate potential payouts with worked examples and an interactive odds board.",
+      "category": "Educational applications",
+      "previewUrl": "https://dacameragirl.github.io/Bettin2Win/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/bettin2win.webp",
+          "alt": "Bettin2Win interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "Compass-Ultra": {
+      "title": "Compass Ultra",
+      "description": "Review feature flags and policy gates, compare release snapshots and export evidence for a deployment decision.",
+      "category": "Developer tools and DevOps",
+      "previewUrl": "https://www.compassultra.com/app?demo=true",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/compass-ultra.webp",
+          "alt": "Compass Ultra interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "floating-panda-dream": {
+      "title": "Floating Panda Dream",
+      "description": "Guide a floating panda through a soft, dreamlike world using timed movement and dashes.",
+      "category": "Games and interactive entertainment",
+      "previewUrl": "https://dacameragirl.github.io/floating-panda-dream/",
+      "previewLabel": "Play",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/floating-panda-dream.webp",
+          "alt": "Floating Panda Dream interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "Folly-Beach-Flow": {
+      "title": "Folly Beach Flow",
+      "description": "Check a beach-focused crowd and traffic dashboard to help plan a trip to Folly Beach.",
+      "category": "Mobile applications",
+      "previewUrl": "https://dacameragirl.github.io/Folly-Beach-Flow/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/folly-beach-flow.webp",
+          "alt": "Folly Beach Flow interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "GLB_FACTORY": {
+      "title": "GLB Factory",
+      "description": "Experiment with photos, 3D creatures and hybrids in a browser workspace, then export models as GLB files.",
+      "category": "3D modeling and cinematic production",
+      "previewUrl": "https://dacameragirl.github.io/GLB_FACTORY/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/glb-factory.webp",
+          "alt": "GLB Factory interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "Magic-Music-Maker-Showcase": {
+      "title": "Magic Music Maker",
+      "description": "Turn influences, lyric ideas and instrument choices into a song concept, editable lyrics and an original generated track in a six-step workshop.",
+      "category": "Media and creative applications",
+      "aliases": [
+        "music-mash-lab"
+      ],
+      "previewUrl": "https://music-mash-lab.onrender.com/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/magic-music-maker-showcase.webp",
+          "alt": "Magic Music Makerâ€™s six-step song workshop, starting with genre selection",
+          "width": 1000,
+          "height": 672,
+          "approved": true
+        }
+      ]
+    },
+    "my-Job_Assistant": {
+      "title": "My Job Assistant",
+      "description": "A browser workbench for text evaluation, search satisfaction and keyword relevance tasks, with modular rating and review tools.",
+      "category": "Business and productivity",
+      "previewUrl": "https://dacameragirl.github.io/my-Job_Assistant/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/my-job-assistant.webp",
+          "alt": "My Job Assistant interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "passport-solitaire": {
+      "title": "Passport Solitaire",
+      "description": "Play Klondike and collect passport stamps as you win, with a travel theme that gives each game a destination.",
+      "category": "Games and interactive entertainment",
+      "previewUrl": "https://dacameragirl.github.io/passport-solitaire/",
+      "previewLabel": "Play",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/passport-solitaire.webp",
+          "alt": "Passport Solitaire interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "PredictaOps-Pro-Showcase": {
+      "title": "PredictaOps Pro",
+      "description": "A predictive-maintenance product for reviewing machine-health signals and remaining-life estimates where the evidence supports them.",
+      "category": "Data analytics"
+    },
+    "RetroArcade": {
+      "title": "RetroArcade 3D",
+      "description": "A walkable browser arcade resort in development, with dedicated cabinets, sports games and virtual-chip card and dice tables. The public RetroArcade casino floor is available to play separately.",
+      "category": "Games and interactive entertainment",
+      "featured": true,
+      "featureLabel": "3D browser arcade",
+      "status": "Beta",
+      "previewLabel": "Play the 3D arcade",
+      "secondaryLinks": [
+        {
+          "label": "Play the classic casino floor",
+          "url": "https://dacameragirl.github.io/RetroArcade/"
+        }
+      ],
+      "milestones": [
+        {
+          "title": "30-cabinet browser entry and exit smoke test",
+          "weight": 30,
+          "verifiedComplete": true,
+          "evidenceUrl": "https://github.com/DaCameraGirl/RetroArcade/blob/main/ARCADE_3D_HANDOFF.md"
+        }
+      ],
+      "lastMeaningfulUpdate": "The public 3D arcade and classic casino floor are playable. The Grand showroom shown here comes from a newer development build. Full-catalog gameplay certification remains pending.",
+      "previewUrl": "https://dacameragirl.github.io/RetroArcade/arcade/",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/retroarcade.webp",
+          "alt": "Player avatar on the Grand arcade floor, surrounded by illuminated game cabinets",
+          "width": 1000,
+          "height": 625,
+          "approved": true,
+          "caption": "RetroArcade Grand development build."
+        },
+        {
+          "type": "image",
+          "src": "assets/projects/retroarcade-classic.webp",
+          "alt": "RetroArcade classic casino floor with game categories",
+          "width": 1000,
+          "height": 625,
+          "approved": true,
+          "caption": "The publicly launched classic casino floor."
+        }
+      ],
+      "milestoneScope": "30-cabinet entry and exit smoke checks"
+    },
+    "SharkToothFinder": {
+      "title": "Shark Tooth Finder",
+      "description": "Use a phone camera or photo to inspect possible surface-visible shark teeth, compare tentative identifications and record finds in an offline collection.",
+      "category": "Mobile applications",
+      "featured": true,
+      "featureLabel": "Mobile computer vision",
+      "status": "Beta",
+      "milestones": [
+        {
+          "title": "Repository, Expo TypeScript Architecture & CI/CD",
+          "weight": 1,
+          "verifiedComplete": true,
+          "evidenceUrl": "https://github.com/DaCameraGirl/SharkToothFinder/blob/main/showcase/project-metadata.json"
+        },
+        {
+          "title": "Hybrid CV Pipeline, Visual Enhancement & Persistent Tracker",
+          "weight": 1,
+          "verifiedComplete": true,
+          "evidenceUrl": "https://github.com/DaCameraGirl/SharkToothFinder/blob/main/showcase/project-metadata.json"
+        },
+        {
+          "title": "Coastal Mobile UI: Live Scanner, Loupe, Collection & Offline Map",
+          "weight": 1,
+          "verifiedComplete": true,
+          "evidenceUrl": "https://github.com/DaCameraGirl/SharkToothFinder/blob/main/showcase/project-metadata.json"
+        },
+        {
+          "title": "Offline ML Training & Photo Evaluation Scripts",
+          "weight": 1,
+          "verifiedComplete": true,
+          "evidenceUrl": "https://github.com/DaCameraGirl/SharkToothFinder/blob/main/showcase/project-metadata.json"
+        },
+        {
+          "title": "Evaluation on Owner Dec 4, 2026 Beach Photos & Native Device QA",
+          "weight": 1,
+          "verifiedComplete": false,
+          "evidenceUrl": "https://github.com/DaCameraGirl/SharkToothFinder/blob/main/showcase/project-metadata.json"
+        }
+      ],
+      "milestoneScope": "Documented development milestones",
+      "lastMeaningfulUpdate": "The web preview includes the scanner, inspection tools and offline collection. Field-photo evaluation and native-device QA remain pending.",
+      "previewLabel": "Open the web preview",
+      "previewUrl": "https://dacameragirl.github.io/SharkToothFinder/",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/sharktoothfinder.webp",
+          "alt": "Mobile Shark Tooth Finder scanner with a camera permission prompt and a photo import option",
+          "width": 425,
+          "height": 850,
+          "approved": true,
+          "caption": "Mobile web preview of the scanner."
+        }
+      ]
+    },
+    "vibe-coding-platform": {
+      "title": "Vibe Coding Platform",
+      "description": "A prompt-to-app workspace that generates applications in a sandbox and pairs a live preview with editable files and command logs.",
+      "category": "Developer tools and DevOps",
+      "previewUrl": "https://vibe-coding-platform-seven-murex-42.vercel.app",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/vibe-coding-platform.webp",
+          "alt": "Vibe Coding Platform interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "ai-eval-job-radar": {
+      "title": "AI Eval Job Radar",
+      "description": "Track AI evaluation, training and annotation platforms in a data app that periodically checks links and signup availability.",
+      "category": "Data analytics",
+      "previewUrl": "https://dacameragirl.github.io/ai-eval-job-radar/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/ai-eval-job-radar.webp",
+          "alt": "AI Eval Job Radar interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "AI-Video-Annotator": {
+      "title": "AI Video Annotator",
+      "description": "Review warehouse footage in the browser with object detection, detection zones, heatmaps and caption QA. Processing stays on the device.",
+      "category": "Media and creative applications",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/ai-video-annotator.webp",
+          "alt": "AI Video Annotator Suite with a local video upload workspace",
+          "width": 1000,
+          "height": 648,
+          "approved": true,
+          "caption": "Local build of the public browser application."
+        }
+      ],
+      "previewUrl": "https://dacameragirl.github.io/AI-Video-Annotator/",
+      "previewLabel": "Open the video workspace"
+    },
+    "All_In_1_Arcade": {
+      "title": "All-in-One Arcade",
+      "description": "A browser collection of solitaire variants, including Klondike and the ocean-themed Tri-Peaks board.",
+      "category": "Games and interactive entertainment"
+    },
+    "angel-gates": {
+      "title": "Angel Gates",
+      "description": "A property access add-on designed for existing barrier arms, with access events and incident evidence available for review.",
+      "category": "Business and productivity",
+      "previewUrl": "https://dacameragirl.github.io/angel-gates/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/angel-gates.webp",
+          "alt": "Angel Gates interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "Chloe_On_A_Pedastal": {
+      "title": "Chloe on a Pedestal",
+      "description": "Assemble a 50-piece browser jigsaw with a cartoon-styled photograph of Chloe.",
+      "category": "Games and interactive entertainment",
+      "previewUrl": "https://dacameragirl.github.io/Chloe_On_A_Pedastal/",
+      "previewLabel": "Play",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/chloe-on-a-pedastal.webp",
+          "alt": "Chloe on a Pedestal interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "CrabbyPuzzle": {
+      "title": "Crabby Puzzle",
+      "description": "Solve ocean-themed puzzles featuring mermaids, crabs, lobsters and other sea life.",
+      "category": "Games and interactive entertainment",
+      "previewUrl": "https://dacameragirl.github.io/CrabbyPuzzle/",
+      "previewLabel": "Play",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/crabbypuzzle.webp",
+          "alt": "Crabby Puzzle interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "DeckFlowWeb": {
+      "title": "DeckFlow Web",
+      "description": "Mix tracks in a browser DJ deck with tempo controls, cue points and looping.",
+      "category": "Media and creative applications",
+      "previewUrl": "https://dacameragirl.github.io/DeckFlowWeb/",
+      "previewLabel": "View project site"
+    },
+    "dicom-forge": {
+      "title": "DICOM Forge",
+      "description": "Prepare medical imaging data for research workflows with DICOM intake, de-identification, quality checks and export for 3D Slicer or ITK-SNAP.",
+      "category": "Data analytics",
+      "previewUrl": "https://dacameragirl.github.io/dicom-forge/",
+      "previewLabel": "View project site"
+    },
+    "exif-lens": {
+      "title": "EXIF Lens",
+      "description": "Drop a photo into the browser to review its EXIF camera settings and image metadata locally.",
+      "category": "Media and creative applications",
+      "previewUrl": "https://dacameragirl.github.io/exif-lens/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/exif-lens.webp",
+          "alt": "EXIF Lens interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "FroggerForge": {
+      "title": "FroggerForge",
+      "description": "Guide a character across traffic and a river in a standalone Canvas arcade game.",
+      "category": "Games and interactive entertainment",
+      "previewUrl": "https://dacameragirl.github.io/FroggerForge/",
+      "previewLabel": "Play",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/froggerforge.webp",
+          "alt": "FroggerForge interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "game-engine-lab": {
+      "title": "Game Engine Lab",
+      "description": "Explore four engine-inspired browser games alongside development examples for Godot, Panda3D, Solar2D and Stride.",
+      "category": "Developer tools and DevOps",
+      "previewUrl": "https://dacameragirl.github.io/game-engine-lab/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/game-engine-lab.webp",
+          "alt": "Game Engine Lab interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "gatekeeper": {
+      "title": "GateKeeper",
+      "description": "An AI-assisted release review tool that combines policy checks, a risk assessment and a readiness report for pull requests.",
+      "category": "Developer tools and DevOps",
+      "previewUrl": "https://dacameragirl.github.io/gatekeeper/",
+      "previewLabel": "View project site",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/gatekeeper.webp",
+          "alt": "GateKeeper project site",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "holdem-arcade": {
+      "title": "Holdâ€™em Arcade",
+      "description": "A Texas Holdâ€™em poker game built for a retro arcade setting.",
+      "category": "Games and interactive entertainment"
+    },
+    "hydra-evaluator-app": {
+      "title": "Hydra Evaluator",
+      "description": "Compare image-edit model results in a browser workspace, with optional AI-assisted grading.",
+      "category": "Artificial intelligence and agentic engineering",
+      "previewUrl": "https://dacameragirl.github.io/hydra-evaluator-app/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/hydra-evaluator-app.webp",
+          "alt": "Hydra Evaluator interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "IAI_RESEARCH_GENIE": {
+      "title": "Research Genie",
+      "description": "A research assistant for finding prior art, screening results and drafting candidate findings for review.",
+      "category": "Research and experimental technology"
+    },
+    "Jaxons-Number-Genius-Lab": {
+      "title": "Jaxonâ€™s Number Genius Lab",
+      "description": "Explore numbers through a game-like learning space with practice activities and interactive number tools.",
+      "category": "Educational applications",
+      "previewUrl": "https://dacameragirl.github.io/Jaxons-Number-Genius-Lab/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/jaxons-number-genius-lab.webp",
+          "alt": "Jaxonâ€™s Number Genius Lab interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "Jaxons-Numbers-Games": {
+      "title": "Numbers Râ€™ Everywhere",
+      "description": "A playful number lab with seven games, spoken feedback, a calculator and animated number effects.",
+      "category": "Educational applications",
+      "previewUrl": "https://dacameragirl.github.io/Jaxons-Numbers-Games/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/jaxons-numbers-games.webp",
+          "alt": "Numbers Râ€™ Everywhere interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "Jaxons-Rhyming-Clock": {
+      "title": "Jaxonâ€™s Rhyming Clock",
+      "description": "Practice telling time and recognizing numbers with a retro-styled clock and spoken rhymes.",
+      "category": "Educational applications",
+      "previewUrl": "https://dacameragirl.github.io/Jaxons-Rhyming-Clock/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/jaxons-rhyming-clock.webp",
+          "alt": "Jaxonâ€™s Rhyming Clock interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "latent-observatory": {
+      "title": "Latent Observatory",
+      "description": "Explore the geometry of neural network embeddings in an interactive 3D visualization built around ParaView and vtk.js.",
+      "category": "Research and experimental technology"
+    },
+    "launchpad": {
+      "title": "Angelaâ€™s Launchpad",
+      "description": "An earlier browser launchpad that organizes Angelaâ€™s apps, games and utilities by group.",
+      "category": "Business and productivity",
+      "previewUrl": "https://dacameragirl.github.io/launchpad/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/launchpad.webp",
+          "alt": "Angelaâ€™s Launchpad interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "libre-design-workspace": {
+      "title": "Libre Design Workspace",
+      "description": "A workspace for open-source design tools spanning illustration, image editing, 3D modeling and electronics.",
+      "category": "3D modeling and cinematic production",
+      "previewUrl": "https://dacameragirl.github.io/libre-design-workspace/",
+      "previewLabel": "View project site"
+    },
+    "license-zapper": {
+      "title": "License Zapper",
+      "description": "A repository maintenance utility for applying a license to projects that lack one.",
+      "category": "Developer tools and DevOps",
+      "previewUrl": "https://dacameragirl.github.io/license-zapper/",
+      "previewLabel": "View project site"
+    },
+    "lighthouse": {
+      "title": "Lighthouse",
+      "description": "Plan and track how a startup is listed across directories, from choosing targets to recording submissions and monitoring backlinks.",
+      "category": "Business and productivity",
+      "previewLabel": "Open Lighthouse",
+      "previewUrl": "https://lighthouse-8b66.onrender.com/",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/lighthouse.webp",
+          "alt": "Lighthouse public sign-in screen",
+          "width": 1000,
+          "height": 672,
+          "approved": true
+        }
+      ]
+    },
+    "LostLittleGirl": {
+      "title": "Lost Little Girl",
+      "description": "Explore an interactive story, make choices along the way and find a path home.",
+      "category": "Games and interactive entertainment",
+      "previewUrl": "https://dacameragirl.github.io/LostLittleGirl/",
+      "previewLabel": "Play",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/lostlittlegirl.webp",
+          "alt": "Lost Little Girl interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "math-bingo": {
+      "title": "Math Bingo",
+      "description": "Solve number clues and mark matching squares in the Numbers R Us browser bingo game.",
+      "category": "Educational applications",
+      "previewUrl": "https://dacameragirl.github.io/math-bingo/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/math-bingo.webp",
+          "alt": "Math Bingo interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "MiniMe": {
+      "title": "MiniMe",
+      "description": "A collection of playful browser experiments, including an interactive fairy companion and an animated multilingual translator.",
+      "category": "Media and creative applications",
+      "previewUrl": "https://dacameragirl.github.io/MiniMe/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/minime.webp",
+          "alt": "MiniMe interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "mobile-mechanics": {
+      "title": "Morganâ€™s Mobile Mechanics",
+      "description": "A business website introducing a mobile mechanic service and helping customers get in touch.",
+      "category": "Business and productivity",
+      "previewUrl": "https://dacameragirl.github.io/mobile-mechanics/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/mobile-mechanics.webp",
+          "alt": "Morganâ€™s Mobile Mechanics interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "ocean-slots": {
+      "title": "Tide & Treasure Slots",
+      "description": "Spin sea-themed reels in a browser slot game inspired by underwater treasure.",
+      "category": "Games and interactive entertainment",
+      "previewUrl": "https://dacameragirl.github.io/ocean-slots/",
+      "previewLabel": "Play",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/ocean-slots.webp",
+          "alt": "Tide & Treasure Slots interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "OpenClaw-Academy": {
+      "title": "OpenClaw Academy",
+      "description": "Practice AI evaluation workflows with study modules, quizzes and exercises for rubrics and unit tests.",
+      "category": "Educational applications",
+      "previewUrl": "https://dacameragirl.github.io/OpenClaw-Academy/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/openclaw-academy.webp",
+          "alt": "OpenClaw Academy interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "OpenClaw-Experts": {
+      "title": "OpenClaw Experts",
+      "description": "A rubric-building and reference workspace for people practicing structured AI response evaluation.",
+      "category": "Educational applications",
+      "previewUrl": "https://dacameragirl.github.io/OpenClaw-Experts/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/openclaw-experts.webp",
+          "alt": "OpenClaw Experts interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "OpenClaw-Interactive": {
+      "title": "OpenClaw Interactive",
+      "description": "Explore an interactive reference for AI evaluation, including rubric construction, annotation and workflow tracking.",
+      "category": "Educational applications",
+      "previewUrl": "https://dacameragirl.github.io/OpenClaw-Interactive/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/openclaw-interactive.webp",
+          "alt": "OpenClaw Interactive interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "payload-revealer": {
+      "title": "Payload Revealer",
+      "description": "Inspect copied text for invisible Unicode characters and review hidden text before using it in an AI workflow.",
+      "category": "Cybersecurity",
+      "previewUrl": "https://dacameragirl.github.io/payload-revealer/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/payload-revealer.webp",
+          "alt": "Payload Revealer interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "pie-charts": {
+      "title": "Pie Charts",
+      "description": "A small data visualization project centered on pie-chart examples.",
+      "category": "Data analytics"
+    },
+    "pixelforge": {
+      "title": "PixelForge",
+      "description": "Play five browser arcade games and explore companion experiments for Pygame, Love2D, Defold and MonoGame.",
+      "category": "Games and interactive entertainment",
+      "previewUrl": "https://dacameragirl.github.io/pixelforge/",
+      "previewLabel": "Play",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/pixelforge.webp",
+          "alt": "PixelForge interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "Pre-Flight_Checklist": {
+      "title": "Pre-Flight Checklist",
+      "description": "Developer tooling for inspecting feature flags and testing configuration overrides in browser applications.",
+      "category": "Developer tools and DevOps",
+      "previewUrl": "https://dacameragirl.github.io/Pre-Flight_Checklist/",
+      "previewLabel": "View project site",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/pre-flight-checklist.webp",
+          "alt": "Pre-Flight Checklist project site",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "pride-game-jam-2026": {
+      "title": "Prism Playgrounds",
+      "description": "A family-friendly Pride game jam arcade with short activities including Parade Catch, Flag Builder and Kindness Match.",
+      "category": "Games and interactive entertainment",
+      "previewUrl": "https://dacameragirl.github.io/pride-game-jam-2026/",
+      "previewLabel": "Play",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/pride-game-jam-2026.webp",
+          "alt": "Prism Playgrounds interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "Project101": {
+      "title": "Project 101",
+      "description": "An early project scaffold with a public landing page and a starting repository.",
+      "category": "Research and experimental technology",
+      "status": "Planning",
+      "previewUrl": "https://dacameragirl.github.io/Project101/",
+      "previewLabel": "View project site",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/project101.webp",
+          "alt": "Project 101 project site",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "Public-Profile-Finder": {
+      "title": "Public Profile Finder",
+      "description": "Review candidate profiles against public clues such as names, handles and bio details in a browser workspace.",
+      "category": "Research and experimental technology",
+      "previewUrl": "https://dacameragirl.github.io/Public-Profile-Finder/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/public-profile-finder.webp",
+          "alt": "Public Profile Finder interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "Quality_Trainer": {
+      "title": "Image Quality Trainer",
+      "description": "Practice evaluating image quality with interactive examples, scoring guidance and answer cross-checks.",
+      "category": "Educational applications",
+      "previewUrl": "https://dacameragirl.github.io/Quality_Trainer/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/quality-trainer.webp",
+          "alt": "Image Quality Trainer interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "quantum-command-52": {
+      "title": "Quantum Command 52",
+      "description": "A quantum computing lab for exploring Qiskit workflows and tracking experimental resources and runs.",
+      "category": "Research and experimental technology",
+      "previewUrl": "https://dacameragirl.github.io/quantum-command-52/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/quantum-command-52.webp",
+          "alt": "Quantum Command 52 interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "Restore_Deleted_Google_Drive_Pro": {
+      "title": "Google Drive Trash Restore",
+      "description": "Restore trashed Google Drive files in bulk using an authenticated command-line workflow that handles multiple pages of results.",
+      "category": "Business and productivity"
+    },
+    "reveal-suite": {
+      "title": "Reveal Suite",
+      "description": "Combine a Unicode text inspection pass with a rendered-page review to flag hard-to-see characters and hidden page text.",
+      "category": "Cybersecurity",
+      "previewUrl": "https://dacameragirl.github.io/reveal-suite/",
+      "previewLabel": "View project site"
+    },
+    "RoseOps-Studio": {
+      "title": "RoseOps Studio",
+      "description": "Build visual automation flows by connecting nodes and organizing repeatable runbooks in a browser workspace.",
+      "category": "Developer tools and DevOps",
+      "previewUrl": "https://dacameragirl.github.io/RoseOps-Studio/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/roseops-studio.webp",
+          "alt": "RoseOps Studio interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "sea-drifter": {
+      "title": "Pick: The Sunken Tale",
+      "description": "A choose-your-own-adventure mermaid story with branching endings, read-aloud narration and ocean facts woven into each scene.",
+      "category": "Games and interactive entertainment",
+      "previewUrl": "https://dacameragirl.github.io/sea-drifter/",
+      "previewLabel": "Play",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/sea-drifter.webp",
+          "alt": "Pick: The Sunken Tale interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "selection-improvement-experts": {
+      "title": "Selection Improvement Experts",
+      "description": "Draft, check and package technical task submissions in a workspace with structured review tools.",
+      "category": "Business and productivity",
+      "previewUrl": "https://dacameragirl.github.io/selection-improvement-experts/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/selection-improvement-experts.webp",
+          "alt": "Selection Improvement Experts interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "slicer-forge": {
+      "title": "Slicer Forge",
+      "description": "A 3D Slicer extension for bringing batches of DICOM data through intake, de-identification and quality checks before import.",
+      "category": "3D modeling and cinematic production",
+      "previewUrl": "https://dacameragirl.github.io/slicer-forge/",
+      "previewLabel": "View project site",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/slicer-forge.webp",
+          "alt": "Slicer Forge project site",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "solar-planets": {
+      "title": "Solar Planets",
+      "description": "Explore planets and their orbits in an interactive 3D solar system presented as a browser observatory.",
+      "category": "Educational applications",
+      "previewUrl": "https://dacameragirl.github.io/solar-planets/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/solar-planets.webp",
+          "alt": "Solar Planets interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "Solitaire": {
+      "title": "Solitaire",
+      "description": "Play classic Klondike solitaire in a lightweight browser game.",
+      "category": "Games and interactive entertainment",
+      "previewUrl": "https://dacameragirl.github.io/Solitaire/",
+      "previewLabel": "Play",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/solitaire.webp",
+          "alt": "Solitaire interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "Spectrum": {
+      "title": "Spectrum",
+      "description": "Restore color to a gray world in a Pride-themed Canvas game made for the June Solstice Game Jam.",
+      "category": "Games and interactive entertainment",
+      "previewUrl": "https://dacameragirl.github.io/Spectrum/",
+      "previewLabel": "Play",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/spectrum.webp",
+          "alt": "Spectrum interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "Sporelight": {
+      "title": "Sporelight",
+      "description": "Plant luminous mushrooms and other plants, watch them grow and interact with them in a relaxed browser sandbox.",
+      "category": "Games and interactive entertainment",
+      "previewUrl": "https://dacameragirl.github.io/Sporelight/",
+      "previewLabel": "Play",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/sporelight.webp",
+          "alt": "Sporelight interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "texas-holdem-arcade": {
+      "title": "Texas Holdâ€™em Arcade",
+      "description": "Play arcade-style Texas Holdâ€™em against three computer opponents in a browser.",
+      "category": "Games and interactive entertainment",
+      "previewUrl": "https://dacameragirl.github.io/texas-holdem-arcade/",
+      "previewLabel": "Play",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/texas-holdem-arcade.webp",
+          "alt": "Texas Holdâ€™em Arcade interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "The-Atelier": {
+      "title": "The Atelier",
+      "description": "Develop story openings, characters, worlds and visual directions in a browser-based creative workshop.",
+      "category": "Media and creative applications",
+      "previewUrl": "https://dacameragirl.github.io/The-Atelier/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/the-atelier.webp",
+          "alt": "The Atelier interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "THE_UPSIDE_DOWN_ANGEL": {
+      "title": "Angela AI Accountability",
+      "description": "A documented research archive about inconsistent AI behavior and the difference between observed evidence and interpretation.",
+      "category": "Research and experimental technology"
+    },
+    "time-tracker": {
+      "title": "Time Tracker",
+      "description": "Clock in and out of freelance work sessions and review where your time went in a desktop time tracker.",
+      "category": "Business and productivity",
+      "previewUrl": "https://dacameragirl.github.io/time-tracker/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/time-tracker.webp",
+          "alt": "Time Tracker interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "Vaultline": {
+      "title": "Vaultline",
+      "description": "Organize provenance, quality checks, usage rights and releases for voice and video data used in AI training.",
+      "category": "Data analytics",
+      "previewUrl": "https://dacameragirl.github.io/Vaultline/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/vaultline.webp",
+          "alt": "Vaultline interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "vibecut-studio": {
+      "title": "VibeCut Studio",
+      "description": "A media production workspace for video editing, music sequencing, voice cleanup, captions and export approvals.",
+      "category": "Media and creative applications",
+      "previewUrl": "https://dacameragirl.github.io/vibecut-studio/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/vibecut-studio.webp",
+          "alt": "VibeCut Studio interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "voltline": {
+      "title": "Voltline",
+      "description": "A browser circuit simulator built around Ngspice WebAssembly, with a project scaffold for saved designs, history and shared libraries.",
+      "category": "Developer tools and DevOps"
+    },
+    "Warehouse-Annotator": {
+      "title": "Warehouse Annotator",
+      "description": "Review warehouse images and captions with a structured checklist for scene details and annotation feedback.",
+      "category": "Data analytics",
+      "status": "Archived",
+      "previewUrl": "https://dacameragirl.github.io/Warehouse-Annotator/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/warehouse-annotator.webp",
+          "alt": "Warehouse Annotator interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "Warehouse-Caption-Checker": {
+      "title": "Warehouse Caption Checker",
+      "description": "Check warehouse captions for visible details, completeness and accuracy in a dedicated review interface.",
+      "category": "Data analytics",
+      "status": "Archived",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/warehouse-caption-checker.webp",
+          "alt": "Warehouse Caption Checker with caption type, duration and review inputs",
+          "width": 1000,
+          "height": 648,
+          "approved": true,
+          "caption": "Local build of the caption checker."
+        }
+      ]
+    },
+    "work-hours-tracker": {
+      "title": "Work Hours Tracker",
+      "description": "Track work hours by project and task ID, review totals and export records for spreadsheet use.",
+      "category": "Business and productivity",
+      "previewUrl": "https://dacameragirl.github.io/work-hours-tracker/",
+      "previewLabel": "Open",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/work-hours-tracker.webp",
+          "alt": "Work Hours Tracker interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "Worldcraft": {
+      "title": "Worldcraft",
+      "description": "Expand a game idea into a structured design document covering worlds, characters, mechanics, quests and assets.",
+      "category": "Games and interactive entertainment",
+      "previewUrl": "https://dacameragirl.github.io/Worldcraft/",
+      "previewLabel": "Play",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/worldcraft.webp",
+          "alt": "Worldcraft interface",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    },
+    "Chases_Parody_GTA_Haunt": {
+      "title": "Chaseâ€™s Parody GTA Haunt",
+      "description": "Explore a stormy Halloween neighborhood, evade its roaming characters and find your way back to the safehouse.",
+      "category": "Games and interactive entertainment",
+      "previewUrl": "https://dacameragirl.github.io/Chases_Parody_GTA_Haunt/",
+      "previewLabel": "Play",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/chases-parody-gta-haunt.webp",
+          "alt": "Halloween Heat game interface with mission controls and a stormy neighborhood",
+          "width": 1000,
+          "height": 625,
+          "approved": true
+        }
+      ]
+    }
   },
   "curatedProducts": [
-    {"id":"music-mash-lab","title":"Music Mash Lab","description":"Mix musical styles, sounds and moods to explore new track ideas.","category":"Media and creative applications","previewUrl":"https://music-mash-lab.onrender.com/","media":[{"type":"image","src":"assets/music-screenshot.jpg","alt":"Music Mash Lab home screen inviting visitors to make a song","approved":true}]},
-    {"id":"cheetahlab","title":"CheetahLab","category":"Artificial intelligence and agentic engineering"},
-    {"id":"cheetahcloud","title":"CheetahCloud","category":"Artificial intelligence and agentic engineering"},
-    {"id":"cheetah-chat","title":"Cheetah Chat","category":"Artificial intelligence and agentic engineering"},
-    {"id":"cheetah-redteam","title":"Cheetah AI RedTeam Lab","category":"Cybersecurity"},
-    {"id":"blender-academy","title":"Blender Academy","category":"Educational applications"},
-    {"id":"primal-kingdom","title":"Primal Kingdom","category":"Games and interactive entertainment"},
-    {"id":"reporoulette-studio","title":"RepoRoulette Studio","category":"Media and creative applications"},
-    {"id":"signal-harbor","title":"Signal Harbor","category":"Data analytics"}
-  ]
+    {
+      "id": "blender-academy",
+      "title": "Blender Academy",
+      "description": "An educational project centered on learning Blender and practicing 3D production skills.",
+      "category": "Educational applications"
+    },
+    {
+      "id": "cheetah-redteam",
+      "title": "Cheetah AI RedTeam Lab",
+      "description": "A defensive AI safety lab for evaluating model behavior and documenting the results of controlled tests.",
+      "category": "Cybersecurity"
+    },
+    {
+      "id": "cheetah-chat",
+      "title": "Cheetah Chat",
+      "description": "A conversational AI project in the Cheetah family of tools.",
+      "category": "Artificial intelligence and agentic engineering"
+    },
+    {
+      "id": "cheetahcloud",
+      "title": "CheetahCloud",
+      "description": "A studio project for hosting and operating AI tools.",
+      "category": "Artificial intelligence and agentic engineering"
+    },
+    {
+      "id": "cheetahlab",
+      "title": "CheetahLab",
+      "description": "A user-controlled AI coding and chat workstation with model selection, streamed conversations, workspace tools and human approval for sensitive actions.",
+      "category": "Artificial intelligence and agentic engineering",
+      "featured": true,
+      "featureLabel": "AI engineering workspace",
+      "status": "In Development",
+      "milestones": [
+        {
+          "title": "Multi-provider model capability controls and streamed chat",
+          "weight": 1,
+          "verifiedComplete": true
+        },
+        {
+          "title": "Workspace tools with budgets, approvals and an audit trail",
+          "weight": 1,
+          "verifiedComplete": true
+        },
+        {
+          "title": "Evaluation dashboard and memory evaluation jobs",
+          "weight": 1,
+          "verifiedComplete": true
+        },
+        {
+          "title": "Verification against a live model endpoint for memory evaluation",
+          "weight": 1,
+          "verifiedComplete": false
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/cheetahlab.webp",
+          "alt": "CheetahLab workspace with an empty chat and a human tool approvals panel",
+          "width": 1200,
+          "height": 797,
+          "approved": true,
+          "caption": "Local development build with an empty workspace."
+        }
+      ]
+    },
+    {
+      "id": "primal-kingdom",
+      "title": "Primal Kingdom",
+      "description": "An original cinematic third-person gorilla action-adventure in development. The current visual production includes a rigged character, jungle environments and the Crimson Awakening sequence rendered in Blender.",
+      "category": "Games and interactive entertainment",
+      "featured": true,
+      "featureLabel": "Cinematic game production",
+      "status": "In Development",
+      "milestones": [
+        {
+          "title": "Hero gorilla model, groom, rig and authored movement",
+          "weight": 1,
+          "verifiedComplete": true
+        },
+        {
+          "title": "Crimson Awakening cinematic rendered from the production assets",
+          "weight": 1,
+          "verifiedComplete": true
+        },
+        {
+          "title": "Skeletal and groom exports re-imported in Blender",
+          "weight": 1,
+          "verifiedComplete": true
+        },
+        {
+          "title": "Unreal Engine integration and gameplay verification",
+          "weight": 1,
+          "verifiedComplete": false
+        }
+      ],
+      "lastMeaningfulUpdate": "The studio is developing the character and cinematic in Blender. In-engine gameplay remains unverified.",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/primal-kingdom.webp",
+          "alt": "Primal Kingdomâ€™s gorilla emerges into orange firelight",
+          "width": 1200,
+          "height": 675,
+          "approved": true,
+          "caption": "Crimson Awakening production still, rendered in Blender."
+        }
+      ]
+    },
+    {
+      "id": "reporoulette-studio",
+      "title": "RepoRoulette Studio",
+      "description": "A production workspace for turning demonstrations of real apps and games into short videos, with episode packaging, captions and a review queue.",
+      "category": "Media and creative applications",
+      "status": "In Development",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/reporoulette-studio.webp",
+          "alt": "RepoRoulette Studio creator sign-in screen",
+          "width": 1000,
+          "height": 648,
+          "approved": true,
+          "caption": "Creator Studio entry screen."
+        }
+      ]
+    },
+    {
+      "id": "signal-harbor",
+      "title": "Signal Harbor",
+      "description": "A monitoring project for organizing alerts and reviewing event activity in one place.",
+      "category": "Data analytics",
+      "featured": true,
+      "featureLabel": "Alert and event monitoring"
+    },
+    {
+      "id": "mariselas-market",
+      "title": "Mariselaâ€™s Market",
+      "description": "Plan a week of meals, turn it into a pantry-adjusted shopping list and track household spending. BasketScout compares retailer offers when verified prices are available.",
+      "category": "Business and productivity",
+      "status": "In Development",
+      "milestones": [
+        {
+          "title": "Weekly meal planner, pantry and grocery lists",
+          "weight": 1,
+          "verifiedComplete": true
+        },
+        {
+          "title": "Receipt entry and household spending tools",
+          "weight": 1,
+          "verifiedComplete": true
+        },
+        {
+          "title": "Live basket comparison with multiple authorized retailer sources",
+          "weight": 1,
+          "verifiedComplete": false
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/mariselas-market.webp",
+          "alt": "Mariselaâ€™s Market guest dashboard with meal planner, shopping list and pantry navigation",
+          "width": 1000,
+          "height": 664,
+          "approved": true,
+          "caption": "Guest dashboard from a local demonstration build."
+        }
+      ]
+    },
+    {
+      "id": "cheetah-luxe",
+      "title": "Cheetah Luxe",
+      "category": "Business and productivity",
+      "description": "Customize a digital card and explore a sample profile that can serve as its online destination. The preview demonstrates the digital design experience.",
+      "status": "In Development",
+      "previewUrl": "https://cheetah-luxe-independent.dacameragirl-studio.workers.dev/luxe",
+      "previewLabel": "Open design preview",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/cheetah-luxe.webp",
+          "alt": "Cheetah Luxeâ€™s hosted design preview with a sample digital card",
+          "width": 1000,
+          "height": 648,
+          "approved": true
+        }
+      ],
+      "milestones": [
+        {
+          "title": "Hosted digital card design preview",
+          "weight": 1,
+          "verifiedComplete": true
+        },
+        {
+          "title": "Customization flow checked on desktop and mobile",
+          "weight": 1,
+          "verifiedComplete": true
+        },
+        {
+          "title": "Physical print and NFC readback verification",
+          "weight": 1,
+          "verifiedComplete": false
+        }
+      ]
+    }
+  ],
+  "videos": []
 }

@@ -1,68 +1,522 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T16:20:39.680Z",
+  "generatedAt": "2026-12-07T14:41:28.432Z",
   "discoveredRepositories": 102,
-  "excludedRepositoryCount": 19,
+  "excludedRepositoryCount": 20,
   "groupedRepositoryCount": 8,
   "products": [
     {
-      "id": "bettin2win",
-      "title": "Bettin2Win",
-      "description": "A beginner-friendly guide to understanding sports odds and possible payouts.",
-      "category": "Educational applications",
+      "id": "cheetahlab",
+      "title": "CheetahLab",
+      "description": "A user-controlled AI coding and chat workstation with model selection, streamed conversations, workspace tools and human approval for sensitive actions.",
+      "category": "Artificial intelligence and agentic engineering",
+      "status": "In Development",
+      "featured": true,
+      "featureLabel": "AI engineering workspace",
+      "previewUrl": null,
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/cheetahlab.webp",
+          "alt": "CheetahLab workspace with an empty chat and a human tool approvals panel",
+          "caption": "Local development build with an empty workspace.",
+          "width": 1200,
+          "height": 797
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [
+        {
+          "title": "Multi-provider model capability controls and streamed chat",
+          "weight": 1,
+          "verifiedComplete": true,
+          "evidenceUrl": null
+        },
+        {
+          "title": "Workspace tools with budgets, approvals and an audit trail",
+          "weight": 1,
+          "verifiedComplete": true,
+          "evidenceUrl": null
+        },
+        {
+          "title": "Evaluation dashboard and memory evaluation jobs",
+          "weight": 1,
+          "verifiedComplete": true,
+          "evidenceUrl": null
+        },
+        {
+          "title": "Verification against a live model endpoint for memory evaluation",
+          "weight": 1,
+          "verifiedComplete": false,
+          "evidenceUrl": null
+        }
+      ],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": null,
+      "repositories": [],
+      "stack": []
+    },
+    {
+      "id": "primal-kingdom",
+      "title": "Primal Kingdom",
+      "description": "An original cinematic third-person gorilla action-adventure in development. The current visual production includes a rigged character, jungle environments and the Crimson Awakening sequence rendered in Blender.",
+      "category": "Games and interactive entertainment",
+      "status": "In Development",
+      "featured": true,
+      "featureLabel": "Cinematic game production",
+      "previewUrl": null,
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/primal-kingdom.webp",
+          "alt": "Primal Kingdomâ€™s gorilla emerges into orange firelight",
+          "caption": "Crimson Awakening production still, rendered in Blender.",
+          "width": 1200,
+          "height": 675
+        }
+      ],
+      "lastMeaningfulUpdate": "The studio is developing the character and cinematic in Blender. In-engine gameplay remains unverified.",
+      "milestones": [
+        {
+          "title": "Hero gorilla model, groom, rig and authored movement",
+          "weight": 1,
+          "verifiedComplete": true,
+          "evidenceUrl": null
+        },
+        {
+          "title": "Crimson Awakening cinematic rendered from the production assets",
+          "weight": 1,
+          "verifiedComplete": true,
+          "evidenceUrl": null
+        },
+        {
+          "title": "Skeletal and groom exports re-imported in Blender",
+          "weight": 1,
+          "verifiedComplete": true,
+          "evidenceUrl": null
+        },
+        {
+          "title": "Unreal Engine integration and gameplay verification",
+          "weight": 1,
+          "verifiedComplete": false,
+          "evidenceUrl": null
+        }
+      ],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": null,
+      "repositories": [],
+      "stack": []
+    },
+    {
+      "id": "retroarcade",
+      "title": "RetroArcade 3D",
+      "description": "A walkable browser arcade resort in development, with dedicated cabinets, sports games and virtual-chip card and dice tables. The public RetroArcade casino floor is available to play separately.",
+      "category": "Games and interactive entertainment",
+      "status": "Beta",
+      "featured": true,
+      "featureLabel": "3D browser arcade",
+      "previewUrl": "https://dacameragirl.github.io/RetroArcade/arcade/",
+      "previewLabel": "Play the 3D arcade",
+      "secondaryLinks": [
+        {
+          "label": "Play the classic casino floor",
+          "url": "https://dacameragirl.github.io/RetroArcade/"
+        }
+      ],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/retroarcade.webp",
+          "alt": "Player avatar on the Grand arcade floor, surrounded by illuminated game cabinets",
+          "caption": "RetroArcade Grand development build.",
+          "width": 1000,
+          "height": 625
+        },
+        {
+          "type": "image",
+          "src": "assets/projects/retroarcade-classic.webp",
+          "alt": "RetroArcade classic casino floor with game categories",
+          "caption": "The publicly launched classic casino floor.",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": "The public 3D arcade and classic casino floor are playable. The Grand showroom shown here comes from a newer development build. Full-catalog gameplay certification remains pending.",
+      "milestones": [
+        {
+          "title": "30-cabinet browser entry and exit smoke test",
+          "weight": 30,
+          "verifiedComplete": true,
+          "evidenceUrl": "https://github.com/DaCameraGirl/RetroArcade/blob/main/ARCADE_3D_HANDOFF.md"
+        }
+      ],
+      "progress": 100,
+      "milestoneScope": "30-cabinet entry and exit smoke checks",
+      "sourceUrl": "https://github.com/DaCameraGirl/RetroArcade",
+      "repositories": [
+        "RetroArcade",
+        "RetroArcade-3D-Preview"
+      ],
+      "stack": [
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "sharktoothfinder",
+      "title": "Shark Tooth Finder",
+      "description": "Use a phone camera or photo to inspect possible surface-visible shark teeth, compare tentative identifications and record finds in an offline collection.",
+      "category": "Mobile applications",
+      "status": "Beta",
+      "featured": true,
+      "featureLabel": "Mobile computer vision",
+      "previewUrl": "https://dacameragirl.github.io/SharkToothFinder/",
+      "previewLabel": "Open the web preview",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/sharktoothfinder.webp",
+          "alt": "Mobile Shark Tooth Finder scanner with a camera permission prompt and a photo import option",
+          "caption": "Mobile web preview of the scanner.",
+          "width": 425,
+          "height": 850
+        }
+      ],
+      "lastMeaningfulUpdate": "The web preview includes the scanner, inspection tools and offline collection. Field-photo evaluation and native-device QA remain pending.",
+      "milestones": [
+        {
+          "title": "Repository, Expo TypeScript Architecture & CI/CD",
+          "weight": 1,
+          "verifiedComplete": true,
+          "evidenceUrl": "https://github.com/DaCameraGirl/SharkToothFinder/blob/main/showcase/project-metadata.json"
+        },
+        {
+          "title": "Hybrid CV Pipeline, Visual Enhancement & Persistent Tracker",
+          "weight": 1,
+          "verifiedComplete": true,
+          "evidenceUrl": "https://github.com/DaCameraGirl/SharkToothFinder/blob/main/showcase/project-metadata.json"
+        },
+        {
+          "title": "Coastal Mobile UI: Live Scanner, Loupe, Collection & Offline Map",
+          "weight": 1,
+          "verifiedComplete": true,
+          "evidenceUrl": "https://github.com/DaCameraGirl/SharkToothFinder/blob/main/showcase/project-metadata.json"
+        },
+        {
+          "title": "Offline ML Training & Photo Evaluation Scripts",
+          "weight": 1,
+          "verifiedComplete": true,
+          "evidenceUrl": "https://github.com/DaCameraGirl/SharkToothFinder/blob/main/showcase/project-metadata.json"
+        },
+        {
+          "title": "Evaluation on Owner Dec 4, 2026 Beach Photos & Native Device QA",
+          "weight": 1,
+          "verifiedComplete": false,
+          "evidenceUrl": "https://github.com/DaCameraGirl/SharkToothFinder/blob/main/showcase/project-metadata.json"
+        }
+      ],
+      "progress": 80,
+      "milestoneScope": "Documented development milestones",
+      "sourceUrl": "https://github.com/DaCameraGirl/SharkToothFinder",
+      "repositories": [
+        "SharkToothFinder"
+      ],
+      "stack": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "signal-harbor",
+      "title": "Signal Harbor",
+      "description": "A monitoring project for organizing alerts and reviewing event activity in one place.",
+      "category": "Data analytics",
       "status": null,
       "featured": true,
-      "sourceUrl": "https://github.com/DaCameraGirl/Bettin2Win",
+      "featureLabel": "Alert and event monitoring",
+      "previewUrl": null,
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": null,
+      "repositories": [],
+      "stack": []
+    },
+    {
+      "id": "ai-eval-job-radar",
+      "title": "AI Eval Job Radar",
+      "description": "Track AI evaluation, training and annotation platforms in a data app that periodically checks links and signup availability.",
+      "category": "Data analytics",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/ai-eval-job-radar/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/ai-eval-job-radar.webp",
+          "alt": "AI Eval Job Radar interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/ai-eval-job-radar",
+      "repositories": [
+        "ai-eval-job-radar"
+      ],
+      "stack": [
+        "Python"
+      ]
+    },
+    {
+      "id": "ai-video-annotator",
+      "title": "AI Video Annotator",
+      "description": "Review warehouse footage in the browser with object detection, detection zones, heatmaps and caption QA. Processing stays on the device.",
+      "category": "Media and creative applications",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/AI-Video-Annotator/",
+      "previewLabel": "Open the video workspace",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/ai-video-annotator.webp",
+          "alt": "AI Video Annotator Suite with a local video upload workspace",
+          "caption": "Local build of the public browser application.",
+          "width": 1000,
+          "height": 648
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/AI-Video-Annotator",
+      "repositories": [
+        "AI-Video-Annotator"
+      ],
+      "stack": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "all-in-1-arcade",
+      "title": "All-in-One Arcade",
+      "description": "A browser collection of solitaire variants, including Klondike and the ocean-themed Tri-Peaks board.",
+      "category": "Games and interactive entertainment",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": null,
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/All_In_1_Arcade",
+      "repositories": [
+        "All_In_1_Arcade"
+      ],
+      "stack": []
+    },
+    {
+      "id": "angel-gates",
+      "title": "Angel Gates",
+      "description": "A property access add-on designed for existing barrier arms, with access events and incident evidence available for review.",
+      "category": "Business and productivity",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/angel-gates/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/angel-gates.webp",
+          "alt": "Angel Gates interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/angel-gates",
+      "repositories": [
+        "angel-gates"
+      ],
+      "stack": [
+        "Python"
+      ]
+    },
+    {
+      "id": "the-upside-down-angel",
+      "title": "Angela AI Accountability",
+      "description": "A documented research archive about inconsistent AI behavior and the difference between observed evidence and interpretation.",
+      "category": "Research and experimental technology",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": null,
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/THE_UPSIDE_DOWN_ANGEL",
+      "repositories": [
+        "THE_UPSIDE_DOWN_ANGEL"
+      ],
+      "stack": [
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "launchpad",
+      "title": "Angelaâ€™s Launchpad",
+      "description": "An earlier browser launchpad that organizes Angelaâ€™s apps, games and utilities by group.",
+      "category": "Business and productivity",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/launchpad/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/launchpad.webp",
+          "alt": "Angelaâ€™s Launchpad interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/launchpad",
+      "repositories": [
+        "launchpad"
+      ],
+      "stack": [
+        "HTML"
+      ]
+    },
+    {
+      "id": "bettin2win",
+      "title": "Bettin2Win",
+      "description": "Learn how to read sports odds and calculate potential payouts with worked examples and an interactive odds board.",
+      "category": "Educational applications",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
       "previewUrl": "https://dacameragirl.github.io/Bettin2Win/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/bettin2win.webp",
+          "alt": "Bettin2Win interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/Bettin2Win",
       "repositories": [
         "Bettin2Win"
       ],
       "stack": [
         "TypeScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [
-        {
-          "type": "image",
-          "src": "assets/bettin-live-screenshot.jpg",
-          "alt": "Bettin2Win guide and sample football odds board",
-          "approved": true
-        }
-      ],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
       "id": "blender-academy",
       "title": "Blender Academy",
-      "description": "Public product information is being prepared.",
+      "description": "An educational project centered on learning Blender and practicing 3D production skills.",
       "category": "Educational applications",
       "status": null,
-      "featured": true,
-      "sourceUrl": null,
+      "featured": false,
+      "featureLabel": null,
       "previewUrl": null,
-      "repositories": [],
-      "stack": [],
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [],
+      "lastMeaningfulUpdate": null,
       "milestones": [],
       "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "curated"
+      "milestoneScope": null,
+      "sourceUrl": null,
+      "repositories": [],
+      "stack": []
     },
     {
       "id": "chases-parody-gta-haunt",
-      "title": "Chase's Parody GTA Haunt",
-      "description": "Explore a stormy Halloween neighborhood and make your way back to safety.",
+      "title": "Chaseâ€™s Parody GTA Haunt",
+      "description": "Explore a stormy Halloween neighborhood, evade its roaming characters and find your way back to the safehouse.",
       "category": "Games and interactive entertainment",
       "status": null,
-      "featured": true,
-      "sourceUrl": "https://github.com/DaCameraGirl/Chases_Parody_GTA_Haunt",
+      "featured": false,
+      "featureLabel": null,
       "previewUrl": "https://dacameragirl.github.io/Chases_Parody_GTA_Haunt/",
+      "previewLabel": "Play",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/chases-parody-gta-haunt.webp",
+          "alt": "Halloween Heat game interface with mission controls and a stormy neighborhood",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/Chases_Parody_GTA_Haunt",
       "repositories": [
         "Chases_Halloween_Heat_Realism",
         "Chases_Parody_GTA_Haunt",
@@ -71,107 +525,178 @@
       ],
       "stack": [
         "HTML"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [
-        {
-          "type": "image",
-          "src": "assets/haunt-screenshot.jpg",
-          "alt": "Chase's Parody GTA Haunt game scene",
-          "approved": true
-        }
-      ],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
       "id": "cheetah-redteam",
       "title": "Cheetah AI RedTeam Lab",
-      "description": "Public product information is being prepared.",
+      "description": "A defensive AI safety lab for evaluating model behavior and documenting the results of controlled tests.",
       "category": "Cybersecurity",
       "status": null,
-      "featured": true,
-      "sourceUrl": null,
+      "featured": false,
+      "featureLabel": null,
       "previewUrl": null,
-      "repositories": [],
-      "stack": [],
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [],
+      "lastMeaningfulUpdate": null,
       "milestones": [],
       "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "curated"
+      "milestoneScope": null,
+      "sourceUrl": null,
+      "repositories": [],
+      "stack": []
     },
     {
       "id": "cheetah-chat",
       "title": "Cheetah Chat",
-      "description": "Public product information is being prepared.",
+      "description": "A conversational AI project in the Cheetah family of tools.",
       "category": "Artificial intelligence and agentic engineering",
       "status": null,
-      "featured": true,
-      "sourceUrl": null,
+      "featured": false,
+      "featureLabel": null,
       "previewUrl": null,
-      "repositories": [],
-      "stack": [],
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [],
+      "lastMeaningfulUpdate": null,
       "milestones": [],
       "progress": null,
-      "ownerEstimatePercent": null,
+      "milestoneScope": null,
+      "sourceUrl": null,
+      "repositories": [],
+      "stack": []
+    },
+    {
+      "id": "cheetah-luxe",
+      "title": "Cheetah Luxe",
+      "description": "Customize a digital card and explore a sample profile that can serve as its online destination. The preview demonstrates the digital design experience.",
+      "category": "Business and productivity",
+      "status": "In Development",
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://cheetah-luxe-independent.dacameragirl-studio.workers.dev/luxe",
+      "previewLabel": "Open design preview",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/cheetah-luxe.webp",
+          "alt": "Cheetah Luxeâ€™s hosted design preview with a sample digital card",
+          "width": 1000,
+          "height": 648
+        }
+      ],
       "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "curated"
+      "milestones": [
+        {
+          "title": "Hosted digital card design preview",
+          "weight": 1,
+          "verifiedComplete": true,
+          "evidenceUrl": null
+        },
+        {
+          "title": "Customization flow checked on desktop and mobile",
+          "weight": 1,
+          "verifiedComplete": true,
+          "evidenceUrl": null
+        },
+        {
+          "title": "Physical print and NFC readback verification",
+          "weight": 1,
+          "verifiedComplete": false,
+          "evidenceUrl": null
+        }
+      ],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": null,
+      "repositories": [],
+      "stack": []
     },
     {
       "id": "cheetahcloud",
       "title": "CheetahCloud",
-      "description": "Public product information is being prepared.",
+      "description": "A studio project for hosting and operating AI tools.",
       "category": "Artificial intelligence and agentic engineering",
       "status": null,
-      "featured": true,
-      "sourceUrl": null,
+      "featured": false,
+      "featureLabel": null,
       "previewUrl": null,
-      "repositories": [],
-      "stack": [],
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [],
+      "lastMeaningfulUpdate": null,
       "milestones": [],
       "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "curated"
+      "milestoneScope": null,
+      "sourceUrl": null,
+      "repositories": [],
+      "stack": []
     },
     {
-      "id": "cheetahlab",
-      "title": "CheetahLab",
-      "description": "Public product information is being prepared.",
-      "category": "Artificial intelligence and agentic engineering",
+      "id": "chloe-on-a-pedastal",
+      "title": "Chloe on a Pedestal",
+      "description": "Assemble a 50-piece browser jigsaw with a cartoon-styled photograph of Chloe.",
+      "category": "Games and interactive entertainment",
       "status": null,
-      "featured": true,
-      "sourceUrl": null,
-      "previewUrl": null,
-      "repositories": [],
-      "stack": [],
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/Chloe_On_A_Pedastal/",
+      "previewLabel": "Play",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/chloe-on-a-pedastal.webp",
+          "alt": "Chloe on a Pedestal interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
       "milestones": [],
       "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "curated"
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/Chloe_On_A_Pedastal",
+      "repositories": [
+        "Chloe_On_A_Pedastal"
+      ],
+      "stack": [
+        "JavaScript"
+      ]
     },
     {
       "id": "compass-ultra",
       "title": "Compass Ultra",
-      "description": "Release intelligence for comparing software changes and assessing deployment risk.",
+      "description": "Review feature flags and policy gates, compare release snapshots and export evidence for a deployment decision.",
       "category": "Developer tools and DevOps",
       "status": null,
-      "featured": true,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://www.compassultra.com/app?demo=true",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/compass-ultra.webp",
+          "alt": "Compass Ultra interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/Compass-Ultra",
-      "previewUrl": "https://www.compassultra.com/",
       "repositories": [
         "Compass-Ultra",
         "Compass-Ultra-AI-Dev-Ops",
@@ -179,1760 +704,2036 @@
       ],
       "stack": [
         "HTML"
+      ]
+    },
+    {
+      "id": "crabbypuzzle",
+      "title": "Crabby Puzzle",
+      "description": "Solve ocean-themed puzzles featuring mermaids, crabs, lobsters and other sea life.",
+      "category": "Games and interactive entertainment",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/CrabbyPuzzle/",
+      "previewLabel": "Play",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/crabbypuzzle.webp",
+          "alt": "Crabby Puzzle interface",
+          "width": 1000,
+          "height": 625
+        }
       ],
+      "lastMeaningfulUpdate": null,
       "milestones": [],
       "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/CrabbyPuzzle",
+      "repositories": [
+        "CrabbyPuzzle"
+      ],
+      "stack": [
+        "HTML"
+      ]
+    },
+    {
+      "id": "deckflowweb",
+      "title": "DeckFlow Web",
+      "description": "Mix tracks in a browser DJ deck with tempo controls, cue points and looping.",
+      "category": "Media and creative applications",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/DeckFlowWeb/",
+      "previewLabel": "View project site",
+      "secondaryLinks": [],
+      "aliases": [],
       "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/DeckFlowWeb",
+      "repositories": [
+        "DeckFlowWeb"
+      ],
+      "stack": [
+        "Jupyter Notebook"
+      ]
+    },
+    {
+      "id": "dicom-forge",
+      "title": "DICOM Forge",
+      "description": "Prepare medical imaging data for research workflows with DICOM intake, de-identification, quality checks and export for 3D Slicer or ITK-SNAP.",
+      "category": "Data analytics",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/dicom-forge/",
+      "previewLabel": "View project site",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/dicom-forge",
+      "repositories": [
+        "dicom-forge"
+      ],
+      "stack": [
+        "Python"
+      ]
+    },
+    {
+      "id": "exif-lens",
+      "title": "EXIF Lens",
+      "description": "Drop a photo into the browser to review its EXIF camera settings and image metadata locally.",
+      "category": "Media and creative applications",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/exif-lens/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/exif-lens.webp",
+          "alt": "EXIF Lens interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/exif-lens",
+      "repositories": [
+        "exif-lens"
+      ],
+      "stack": [
+        "TypeScript"
+      ]
     },
     {
       "id": "floating-panda-dream",
       "title": "Floating Panda Dream",
-      "description": "Public project; editorial description pending.",
+      "description": "Guide a floating panda through a soft, dreamlike world using timed movement and dashes.",
       "category": "Games and interactive entertainment",
       "status": null,
-      "featured": true,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/floating-panda-dream/",
+      "previewLabel": "Play",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/floating-panda-dream.webp",
+          "alt": "Floating Panda Dream interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/floating-panda-dream",
-      "previewUrl": null,
       "repositories": [
         "floating-panda-dream"
       ],
       "stack": [
         "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
       "id": "folly-beach-flow",
       "title": "Folly Beach Flow",
-      "description": "Live Folly Beach Crowd Meter + Traffic Flow Tracker. Beautiful beach-themed web app to check real-time conditions before heading down.",
+      "description": "Check a beach-focused crowd and traffic dashboard to help plan a trip to Folly Beach.",
       "category": "Mobile applications",
       "status": null,
-      "featured": true,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/Folly-Beach-Flow/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/folly-beach-flow.webp",
+          "alt": "Folly Beach Flow interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/Folly-Beach-Flow",
-      "previewUrl": null,
       "repositories": [
         "Folly-Beach-Flow"
       ],
       "stack": [
         "HTML"
+      ]
+    },
+    {
+      "id": "froggerforge",
+      "title": "FroggerForge",
+      "description": "Guide a character across traffic and a river in a standalone Canvas arcade game.",
+      "category": "Games and interactive entertainment",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/FroggerForge/",
+      "previewLabel": "Play",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/froggerforge.webp",
+          "alt": "FroggerForge interface",
+          "width": 1000,
+          "height": 625
+        }
       ],
+      "lastMeaningfulUpdate": null,
       "milestones": [],
       "progress": null,
-      "ownerEstimatePercent": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/FroggerForge",
+      "repositories": [
+        "FroggerForge"
+      ],
+      "stack": [
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "game-engine-lab",
+      "title": "Game Engine Lab",
+      "description": "Explore four engine-inspired browser games alongside development examples for Godot, Panda3D, Solar2D and Stride.",
+      "category": "Developer tools and DevOps",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/game-engine-lab/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/game-engine-lab.webp",
+          "alt": "Game Engine Lab interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
       "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/game-engine-lab",
+      "repositories": [
+        "game-engine-lab"
+      ],
+      "stack": [
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "gatekeeper",
+      "title": "GateKeeper",
+      "description": "An AI-assisted release review tool that combines policy checks, a risk assessment and a readiness report for pull requests.",
+      "category": "Developer tools and DevOps",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/gatekeeper/",
+      "previewLabel": "View project site",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/gatekeeper.webp",
+          "alt": "GateKeeper project site",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/gatekeeper",
+      "repositories": [
+        "gatekeeper"
+      ],
+      "stack": [
+        "JavaScript"
+      ]
     },
     {
       "id": "glb-factory",
       "title": "GLB Factory",
-      "description": "Explore photo-based 3D creation and creature experiments in a browser workspace.",
+      "description": "Experiment with photos, 3D creatures and hybrids in a browser workspace, then export models as GLB files.",
       "category": "3D modeling and cinematic production",
       "status": null,
-      "featured": true,
-      "sourceUrl": "https://github.com/DaCameraGirl/GLB_FACTORY",
+      "featured": false,
+      "featureLabel": null,
       "previewUrl": "https://dacameragirl.github.io/GLB_FACTORY/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/glb-factory.webp",
+          "alt": "GLB Factory interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/GLB_FACTORY",
       "repositories": [
         "GLB_FACTORY",
         "photo-to-glb-auto"
       ],
       "stack": [
         "TypeScript"
-      ],
+      ]
+    },
+    {
+      "id": "restore-deleted-google-drive-pro",
+      "title": "Google Drive Trash Restore",
+      "description": "Restore trashed Google Drive files in bulk using an authenticated command-line workflow that handles multiple pages of results.",
+      "category": "Business and productivity",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": null,
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [],
+      "lastMeaningfulUpdate": null,
       "milestones": [],
       "progress": null,
-      "ownerEstimatePercent": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/Restore_Deleted_Google_Drive_Pro",
+      "repositories": [
+        "Restore_Deleted_Google_Drive_Pro"
+      ],
+      "stack": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "holdem-arcade",
+      "title": "Holdâ€™em Arcade",
+      "description": "A Texas Holdâ€™em poker game built for a retro arcade setting.",
+      "category": "Games and interactive entertainment",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": null,
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [],
       "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/holdem-arcade",
+      "repositories": [
+        "holdem-arcade"
+      ],
+      "stack": []
+    },
+    {
+      "id": "hydra-evaluator-app",
+      "title": "Hydra Evaluator",
+      "description": "Compare image-edit model results in a browser workspace, with optional AI-assisted grading.",
+      "category": "Artificial intelligence and agentic engineering",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/hydra-evaluator-app/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
       "media": [
         {
           "type": "image",
-          "src": "assets/glb-screenshot.jpg",
-          "alt": "GLB Factory interface with 3D creatures and photo tools",
-          "approved": true
+          "src": "assets/projects/hydra-evaluator-app.webp",
+          "alt": "Hydra Evaluator interface",
+          "width": 1000,
+          "height": 625
         }
       ],
-      "videoUrl": null,
-      "visibility": "public"
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/hydra-evaluator-app",
+      "repositories": [
+        "hydra-evaluator-app"
+      ],
+      "stack": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "quality-trainer",
+      "title": "Image Quality Trainer",
+      "description": "Practice evaluating image quality with interactive examples, scoring guidance and answer cross-checks.",
+      "category": "Educational applications",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/Quality_Trainer/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/quality-trainer.webp",
+          "alt": "Image Quality Trainer interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/Quality_Trainer",
+      "repositories": [
+        "Quality_Trainer"
+      ],
+      "stack": [
+        "HTML"
+      ]
+    },
+    {
+      "id": "jaxons-number-genius-lab",
+      "title": "Jaxonâ€™s Number Genius Lab",
+      "description": "Explore numbers through a game-like learning space with practice activities and interactive number tools.",
+      "category": "Educational applications",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/Jaxons-Number-Genius-Lab/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/jaxons-number-genius-lab.webp",
+          "alt": "Jaxonâ€™s Number Genius Lab interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/Jaxons-Number-Genius-Lab",
+      "repositories": [
+        "Jaxons-Number-Genius-Lab"
+      ],
+      "stack": [
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "jaxons-rhyming-clock",
+      "title": "Jaxonâ€™s Rhyming Clock",
+      "description": "Practice telling time and recognizing numbers with a retro-styled clock and spoken rhymes.",
+      "category": "Educational applications",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/Jaxons-Rhyming-Clock/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/jaxons-rhyming-clock.webp",
+          "alt": "Jaxonâ€™s Rhyming Clock interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/Jaxons-Rhyming-Clock",
+      "repositories": [
+        "Jaxons-Rhyming-Clock"
+      ],
+      "stack": [
+        "HTML"
+      ]
+    },
+    {
+      "id": "latent-observatory",
+      "title": "Latent Observatory",
+      "description": "Explore the geometry of neural network embeddings in an interactive 3D visualization built around ParaView and vtk.js.",
+      "category": "Research and experimental technology",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": null,
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/latent-observatory",
+      "repositories": [
+        "latent-observatory"
+      ],
+      "stack": [
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "libre-design-workspace",
+      "title": "Libre Design Workspace",
+      "description": "A workspace for open-source design tools spanning illustration, image editing, 3D modeling and electronics.",
+      "category": "3D modeling and cinematic production",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/libre-design-workspace/",
+      "previewLabel": "View project site",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/libre-design-workspace",
+      "repositories": [
+        "libre-design-workspace"
+      ],
+      "stack": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "license-zapper",
+      "title": "License Zapper",
+      "description": "A repository maintenance utility for applying a license to projects that lack one.",
+      "category": "Developer tools and DevOps",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/license-zapper/",
+      "previewLabel": "View project site",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/license-zapper",
+      "repositories": [
+        "license-zapper"
+      ],
+      "stack": [
+        "Shell"
+      ]
+    },
+    {
+      "id": "lighthouse",
+      "title": "Lighthouse",
+      "description": "Plan and track how a startup is listed across directories, from choosing targets to recording submissions and monitoring backlinks.",
+      "category": "Business and productivity",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://lighthouse-8b66.onrender.com/",
+      "previewLabel": "Open Lighthouse",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/lighthouse.webp",
+          "alt": "Lighthouse public sign-in screen",
+          "width": 1000,
+          "height": 672
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/lighthouse",
+      "repositories": [
+        "lighthouse"
+      ],
+      "stack": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "lostlittlegirl",
+      "title": "Lost Little Girl",
+      "description": "Explore an interactive story, make choices along the way and find a path home.",
+      "category": "Games and interactive entertainment",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/LostLittleGirl/",
+      "previewLabel": "Play",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/lostlittlegirl.webp",
+          "alt": "Lost Little Girl interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/LostLittleGirl",
+      "repositories": [
+        "LostLittleGirl"
+      ],
+      "stack": [
+        "JavaScript"
+      ]
     },
     {
       "id": "magic-music-maker-showcase",
       "title": "Magic Music Maker",
-      "description": "Public showcase README for Magic Music Maker (source is private)",
+      "description": "Turn influences, lyric ideas and instrument choices into a song concept, editable lyrics and an original generated track in a six-step workshop.",
       "category": "Media and creative applications",
       "status": null,
-      "featured": true,
-      "sourceUrl": "https://github.com/DaCameraGirl/Magic-Music-Maker-Showcase",
-      "previewUrl": null,
-      "repositories": [
-        "Magic-Music-Maker-Showcase"
-      ],
-      "stack": [],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "music-mash-lab",
-      "title": "Music Mash Lab",
-      "description": "Mix musical styles, sounds and moods to explore new track ideas.",
-      "category": "Media and creative applications",
-      "status": null,
-      "featured": true,
-      "sourceUrl": null,
+      "featured": false,
+      "featureLabel": null,
       "previewUrl": "https://music-mash-lab.onrender.com/",
-      "repositories": [],
-      "stack": [],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [
+        "music-mash-lab"
+      ],
       "media": [
         {
           "type": "image",
-          "src": "assets/music-screenshot.jpg",
-          "alt": "Music Mash Lab home screen inviting visitors to make a song",
-          "approved": true
+          "src": "assets/projects/magic-music-maker-showcase.webp",
+          "alt": "Magic Music Makerâ€™s six-step song workshop, starting with genre selection",
+          "width": 1000,
+          "height": 672
         }
       ],
-      "videoUrl": null,
-      "visibility": "curated"
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/Magic-Music-Maker-Showcase",
+      "repositories": [
+        "Magic-Music-Maker-Showcase"
+      ],
+      "stack": []
+    },
+    {
+      "id": "mariselas-market",
+      "title": "Mariselaâ€™s Market",
+      "description": "Plan a week of meals, turn it into a pantry-adjusted shopping list and track household spending. BasketScout compares retailer offers when verified prices are available.",
+      "category": "Business and productivity",
+      "status": "In Development",
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": null,
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/mariselas-market.webp",
+          "alt": "Mariselaâ€™s Market guest dashboard with meal planner, shopping list and pantry navigation",
+          "caption": "Guest dashboard from a local demonstration build.",
+          "width": 1000,
+          "height": 664
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [
+        {
+          "title": "Weekly meal planner, pantry and grocery lists",
+          "weight": 1,
+          "verifiedComplete": true,
+          "evidenceUrl": null
+        },
+        {
+          "title": "Receipt entry and household spending tools",
+          "weight": 1,
+          "verifiedComplete": true,
+          "evidenceUrl": null
+        },
+        {
+          "title": "Live basket comparison with multiple authorized retailer sources",
+          "weight": 1,
+          "verifiedComplete": false,
+          "evidenceUrl": null
+        }
+      ],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": null,
+      "repositories": [],
+      "stack": []
+    },
+    {
+      "id": "math-bingo",
+      "title": "Math Bingo",
+      "description": "Solve number clues and mark matching squares in the Numbers R Us browser bingo game.",
+      "category": "Educational applications",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/math-bingo/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/math-bingo.webp",
+          "alt": "Math Bingo interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/math-bingo",
+      "repositories": [
+        "math-bingo"
+      ],
+      "stack": [
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "minime",
+      "title": "MiniMe",
+      "description": "A collection of playful browser experiments, including an interactive fairy companion and an animated multilingual translator.",
+      "category": "Media and creative applications",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/MiniMe/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/minime.webp",
+          "alt": "MiniMe interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/MiniMe",
+      "repositories": [
+        "MiniMe"
+      ],
+      "stack": [
+        "HTML"
+      ]
+    },
+    {
+      "id": "mobile-mechanics",
+      "title": "Morganâ€™s Mobile Mechanics",
+      "description": "A business website introducing a mobile mechanic service and helping customers get in touch.",
+      "category": "Business and productivity",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/mobile-mechanics/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/mobile-mechanics.webp",
+          "alt": "Morganâ€™s Mobile Mechanics interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/mobile-mechanics",
+      "repositories": [
+        "mobile-mechanics"
+      ],
+      "stack": [
+        "HTML"
+      ]
     },
     {
       "id": "my-job-assistant",
       "title": "My Job Assistant",
-      "description": "Public project; editorial description pending.",
+      "description": "A browser workbench for text evaluation, search satisfaction and keyword relevance tasks, with modular rating and review tools.",
       "category": "Business and productivity",
       "status": null,
-      "featured": true,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/my-Job_Assistant/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/my-job-assistant.webp",
+          "alt": "My Job Assistant interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/my-Job_Assistant",
-      "previewUrl": null,
       "repositories": [
         "my-Job_Assistant"
       ],
       "stack": [
         "JavaScript"
+      ]
+    },
+    {
+      "id": "jaxons-numbers-games",
+      "title": "Numbers Râ€™ Everywhere",
+      "description": "A playful number lab with seven games, spoken feedback, a calculator and animated number effects.",
+      "category": "Educational applications",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/Jaxons-Numbers-Games/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/jaxons-numbers-games.webp",
+          "alt": "Numbers Râ€™ Everywhere interface",
+          "width": 1000,
+          "height": 625
+        }
       ],
+      "lastMeaningfulUpdate": null,
       "milestones": [],
       "progress": null,
-      "ownerEstimatePercent": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/Jaxons-Numbers-Games",
+      "repositories": [
+        "Jaxons-Numbers-Games"
+      ],
+      "stack": [
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "openclaw-academy",
+      "title": "OpenClaw Academy",
+      "description": "Practice AI evaluation workflows with study modules, quizzes and exercises for rubrics and unit tests.",
+      "category": "Educational applications",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/OpenClaw-Academy/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/openclaw-academy.webp",
+          "alt": "OpenClaw Academy interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
       "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/OpenClaw-Academy",
+      "repositories": [
+        "OpenClaw-Academy"
+      ],
+      "stack": [
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "openclaw-experts",
+      "title": "OpenClaw Experts",
+      "description": "A rubric-building and reference workspace for people practicing structured AI response evaluation.",
+      "category": "Educational applications",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/OpenClaw-Experts/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/openclaw-experts.webp",
+          "alt": "OpenClaw Experts interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/OpenClaw-Experts",
+      "repositories": [
+        "OpenClaw-Experts"
+      ],
+      "stack": [
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "openclaw-interactive",
+      "title": "OpenClaw Interactive",
+      "description": "Explore an interactive reference for AI evaluation, including rubric construction, annotation and workflow tracking.",
+      "category": "Educational applications",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/OpenClaw-Interactive/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/openclaw-interactive.webp",
+          "alt": "OpenClaw Interactive interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/OpenClaw-Interactive",
+      "repositories": [
+        "OpenClaw-Interactive"
+      ],
+      "stack": [
+        "HTML"
+      ]
     },
     {
       "id": "passport-solitaire",
       "title": "Passport Solitaire",
-      "description": "Travel-themed Klondike solitaire — each win earns a passport stamp ✈️🛂",
+      "description": "Play Klondike and collect passport stamps as you win, with a travel theme that gives each game a destination.",
       "category": "Games and interactive entertainment",
       "status": null,
-      "featured": true,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/passport-solitaire/",
+      "previewLabel": "Play",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/passport-solitaire.webp",
+          "alt": "Passport Solitaire interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/passport-solitaire",
-      "previewUrl": null,
       "repositories": [
         "passport-solitaire",
         "passport-solitaire-world-tour"
       ],
       "stack": [
         "TypeScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "predictaops-pro-showcase",
-      "title": "PredictaOps Pro",
-      "description": "Public showcase for PredictaOps Pro, know what's breaking before it breaks. Source is private.",
-      "category": "Data analytics",
-      "status": null,
-      "featured": true,
-      "sourceUrl": "https://github.com/DaCameraGirl/PredictaOps-Pro-Showcase",
-      "previewUrl": null,
-      "repositories": [
-        "PredictaOps-Pro-Showcase"
-      ],
-      "stack": [],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "primal-kingdom",
-      "title": "Primal Kingdom",
-      "description": "Public product information is being prepared.",
-      "category": "Games and interactive entertainment",
-      "status": null,
-      "featured": true,
-      "sourceUrl": null,
-      "previewUrl": null,
-      "repositories": [],
-      "stack": [],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "curated"
-    },
-    {
-      "id": "reporoulette-studio",
-      "title": "RepoRoulette Studio",
-      "description": "Public product information is being prepared.",
-      "category": "Media and creative applications",
-      "status": null,
-      "featured": true,
-      "sourceUrl": null,
-      "previewUrl": null,
-      "repositories": [],
-      "stack": [],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "curated"
-    },
-    {
-      "id": "retroarcade",
-      "title": "RetroArcade 3D",
-      "description": "Arcade-themed solitaire puzzle collection — Klondike, Tri-Peaks, FreeCell with Easy / Medium / Hard levels",
-      "category": "Games and interactive entertainment",
-      "status": null,
-      "featured": true,
-      "sourceUrl": "https://github.com/DaCameraGirl/RetroArcade",
-      "previewUrl": "https://dacameragirl.github.io/RetroArcade/",
-      "repositories": [
-        "RetroArcade",
-        "RetroArcade-3D-Preview"
-      ],
-      "stack": [
-        "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "sharktoothfinder",
-      "title": "Shark Tooth Finder",
-      "description": "Production mobile computer vision app for beach shark tooth fossil hunting, morphometric analysis, and offline discovery mapping.",
-      "category": "Mobile applications",
-      "status": null,
-      "featured": true,
-      "sourceUrl": "https://github.com/DaCameraGirl/SharkToothFinder",
-      "previewUrl": null,
-      "repositories": [
-        "SharkToothFinder"
-      ],
-      "stack": [
-        "TypeScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "signal-harbor",
-      "title": "Signal Harbor",
-      "description": "Public product information is being prepared.",
-      "category": "Data analytics",
-      "status": null,
-      "featured": true,
-      "sourceUrl": null,
-      "previewUrl": null,
-      "repositories": [],
-      "stack": [],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "curated"
-    },
-    {
-      "id": "spades-online-showcase",
-      "title": "Spades Online",
-      "description": "Bring friends and family together around an online Spades table, even from different places.",
-      "category": "Games and interactive entertainment",
-      "status": null,
-      "featured": true,
-      "sourceUrl": "https://github.com/DaCameraGirl/Spades-Online-Showcase",
-      "previewUrl": "https://spades-online.onrender.com/",
-      "repositories": [
-        "Spades-Online-Showcase"
-      ],
-      "stack": [],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [
-        {
-          "type": "image",
-          "src": "assets/spades-screenshot.jpg",
-          "alt": "Spades Online lobby with tables for friends to join",
-          "approved": true
-        }
-      ],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "vibe-coding-platform",
-      "title": "Vibe Coding Platform",
-      "description": "Public project; editorial description pending.",
-      "category": "Developer tools and DevOps",
-      "status": null,
-      "featured": true,
-      "sourceUrl": "https://github.com/DaCameraGirl/vibe-coding-platform",
-      "previewUrl": null,
-      "repositories": [
-        "vibe-coding-platform"
-      ],
-      "stack": [
-        "TypeScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "ai-eval-job-radar",
-      "title": "Ai Eval Job Radar",
-      "description": "Self-updating data app tracking AI evaluation/training/annotation platforms: DuckDB + dbt + Streamlit, weekly link-health & signup-status refresh via PR.",
-      "category": "Data analytics",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/ai-eval-job-radar",
-      "previewUrl": null,
-      "repositories": [
-        "ai-eval-job-radar"
-      ],
-      "stack": [
-        "Python"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "ai-video-annotator",
-      "title": "AI Video Annotator",
-      "description": "Zero-cloud warehouse video analysis in the browser — COCO-SSD detection, zones, heatmaps, caption QA. 100% local.",
-      "category": "Media and creative applications",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/AI-Video-Annotator",
-      "previewUrl": null,
-      "repositories": [
-        "AI-Video-Annotator"
-      ],
-      "stack": [
-        "TypeScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "all-in-1-arcade",
-      "title": "All In 1 Arcade",
-      "description": "Arcade-style solitaire collection — Klondike, Tri-Peaks Ocean, and more. Playable in the browser, vanilla JS.",
-      "category": "Games and interactive entertainment",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/All_In_1_Arcade",
-      "previewUrl": null,
-      "repositories": [
-        "All_In_1_Arcade"
-      ],
-      "stack": [],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "angel-gates",
-      "title": "Angel Gates",
-      "description": "DoorKing-compatible gate access and incident-evidence add-on for existing barrier-arm properties.",
-      "category": "Business and productivity",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/angel-gates",
-      "previewUrl": null,
-      "repositories": [
-        "angel-gates"
-      ],
-      "stack": [
-        "Python"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "chloe-on-a-pedastal",
-      "title": "Chloe On A Pedastal",
-      "description": "Public project; editorial description pending.",
-      "category": "Business and productivity",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/Chloe_On_A_Pedastal",
-      "previewUrl": null,
-      "repositories": [
-        "Chloe_On_A_Pedastal"
-      ],
-      "stack": [
-        "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "crabbypuzzle",
-      "title": "CrabbyPuzzle",
-      "description": "Ocean-themed puzzle game with mermaids, oysters, tiger fish, crabs, lobsters, and more",
-      "category": "Games and interactive entertainment",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/CrabbyPuzzle",
-      "previewUrl": null,
-      "repositories": [
-        "CrabbyPuzzle"
-      ],
-      "stack": [
-        "HTML"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "deckflowweb",
-      "title": "DeckFlowWeb",
-      "description": "Browser-based DJ mixer with tempo control, loops, and cue points. Built with React, TypeScript, and Elementary Audio (WASM).",
-      "category": "Developer tools and DevOps",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/DeckFlowWeb",
-      "previewUrl": null,
-      "repositories": [
-        "DeckFlowWeb"
-      ],
-      "stack": [
-        "Jupyter Notebook"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "dicom-forge",
-      "title": "Dicom Forge",
-      "description": "Enterprise medical-imaging pipeline: ingest, de-identify, QC, and convert DICOM for 3D Slicer and ITK-SNAP",
-      "category": "3D modeling and cinematic production",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/dicom-forge",
-      "previewUrl": null,
-      "repositories": [
-        "dicom-forge"
-      ],
-      "stack": [
-        "Python"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "exif-lens",
-      "title": "Exif Lens",
-      "description": "Beautiful, private, local-only EXIF metadata viewer for photographers. Drag a photo in, see every camera setting. 100% in-browser, zero uploads. by DaCameraGirl",
-      "category": "Cybersecurity",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/exif-lens",
-      "previewUrl": null,
-      "repositories": [
-        "exif-lens"
-      ],
-      "stack": [
-        "TypeScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "froggerforge",
-      "title": "FroggerForge",
-      "description": "Public project; editorial description pending.",
-      "category": "Games and interactive entertainment",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/FroggerForge",
-      "previewUrl": null,
-      "repositories": [
-        "FroggerForge"
-      ],
-      "stack": [
-        "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "game-engine-lab",
-      "title": "Game Engine Lab",
-      "description": "Public project; editorial description pending.",
-      "category": "Games and interactive entertainment",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/game-engine-lab",
-      "previewUrl": null,
-      "repositories": [
-        "game-engine-lab"
-      ],
-      "stack": [
-        "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "gatekeeper",
-      "title": "Gatekeeper",
-      "description": "Autonomous AI DevOps release gate agent",
-      "category": "Cybersecurity",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/gatekeeper",
-      "previewUrl": null,
-      "repositories": [
-        "gatekeeper"
-      ],
-      "stack": [
-        "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "holdem-arcade",
-      "title": "Holdem Arcade",
-      "description": "Texas Hold'em poker game for retro arcade – built for DaCameraGirl",
-      "category": "Games and interactive entertainment",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/holdem-arcade",
-      "previewUrl": null,
-      "repositories": [
-        "holdem-arcade"
-      ],
-      "stack": [],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "hydra-evaluator-app",
-      "title": "Hydra Evaluator App",
-      "description": "Browser tool for image-edit model evaluation, with optional Claude auto-grading",
-      "category": "3D modeling and cinematic production",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/hydra-evaluator-app",
-      "previewUrl": null,
-      "repositories": [
-        "hydra-evaluator-app"
-      ],
-      "stack": [
-        "TypeScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "iai-research-genie",
-      "title": "IAI RESEARCH GENIE",
-      "description": "Research Genie — prior-art hunt bot with burn gate and candidate drafting",
-      "category": "Artificial intelligence and agentic engineering",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/IAI_RESEARCH_GENIE",
-      "previewUrl": null,
-      "repositories": [
-        "IAI_RESEARCH_GENIE"
-      ],
-      "stack": [
-        "Python"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "jaxons-number-genius-lab",
-      "title": "Jaxons Number Genius Lab",
-      "description": "Public project; editorial description pending.",
-      "category": "Research and experimental technology",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/Jaxons-Number-Genius-Lab",
-      "previewUrl": null,
-      "repositories": [
-        "Jaxons-Number-Genius-Lab"
-      ],
-      "stack": [
-        "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "jaxons-numbers-games",
-      "title": "Jaxons Numbers Games",
-      "description": "Public project; editorial description pending.",
-      "category": "Games and interactive entertainment",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/Jaxons-Numbers-Games",
-      "previewUrl": null,
-      "repositories": [
-        "Jaxons-Numbers-Games"
-      ],
-      "stack": [
-        "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "jaxons-rhyming-clock",
-      "title": "Jaxons Rhyming Clock",
-      "description": "A retro arcade clock that helps Jaxon learn numbers and tell time, with rhymes.",
-      "category": "Games and interactive entertainment",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/Jaxons-Rhyming-Clock",
-      "previewUrl": null,
-      "repositories": [
-        "Jaxons-Rhyming-Clock"
-      ],
-      "stack": [
-        "HTML"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "latent-observatory",
-      "title": "Latent Observatory",
-      "description": "Walk through the internal geometry of a neural network's embedding space — a ParaView/vtk.js observatory for AI research.",
-      "category": "Data analytics",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/latent-observatory",
-      "previewUrl": null,
-      "repositories": [
-        "latent-observatory"
-      ],
-      "stack": [
-        "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "launchpad",
-      "title": "Launchpad",
-      "description": "Public project; editorial description pending.",
-      "category": "Business and productivity",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/launchpad",
-      "previewUrl": null,
-      "repositories": [
-        "launchpad"
-      ],
-      "stack": [
-        "HTML"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "libre-design-workspace",
-      "title": "Libre Design Workspace",
-      "description": "Open-source design workspace for GIMP, Inkscape, Krita, Blender, KiCAD, and electronics design tools",
-      "category": "3D modeling and cinematic production",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/libre-design-workspace",
-      "previewUrl": null,
-      "repositories": [
-        "libre-design-workspace"
-      ],
-      "stack": [
-        "TypeScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "license-zapper",
-      "title": "License Zapper",
-      "description": "Mass LICENSE production: stamp a license into every repo that lacks one",
-      "category": "Developer tools and DevOps",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/license-zapper",
-      "previewUrl": null,
-      "repositories": [
-        "license-zapper"
-      ],
-      "stack": [
-        "Shell"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "lighthouse",
-      "title": "Lighthouse",
-      "description": "Enterprise startup directory submission & distribution platform",
-      "category": "Business and productivity",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/lighthouse",
-      "previewUrl": null,
-      "repositories": [
-        "lighthouse"
-      ],
-      "stack": [
-        "TypeScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "lostlittlegirl",
-      "title": "LostLittleGirl",
-      "description": "Public project; editorial description pending.",
-      "category": "Business and productivity",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/LostLittleGirl",
-      "previewUrl": null,
-      "repositories": [
-        "LostLittleGirl"
-      ],
-      "stack": [
-        "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "math-bingo",
-      "title": "Math Bingo",
-      "description": "Public project; editorial description pending.",
-      "category": "Educational applications",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/math-bingo",
-      "previewUrl": null,
-      "repositories": [
-        "math-bingo"
-      ],
-      "stack": [
-        "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "minime",
-      "title": "MiniMe",
-      "description": "My MiniMe",
-      "category": "Business and productivity",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/MiniMe",
-      "previewUrl": null,
-      "repositories": [
-        "MiniMe"
-      ],
-      "stack": [
-        "HTML"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "mobile-mechanics",
-      "title": "Mobile Mechanics",
-      "description": "Public project; editorial description pending.",
-      "category": "Mobile applications",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/mobile-mechanics",
-      "previewUrl": null,
-      "repositories": [
-        "mobile-mechanics"
-      ],
-      "stack": [
-        "HTML"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "ocean-slots",
-      "title": "Ocean Slots",
-      "description": "🌊 Tide & Treasure Slots — ocean-themed slot machine game",
-      "category": "Games and interactive entertainment",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/ocean-slots",
-      "previewUrl": null,
-      "repositories": [
-        "ocean-slots"
-      ],
-      "stack": [
-        "HTML"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "openclaw-academy",
-      "title": "OpenClaw Academy",
-      "description": "Interactive OpenClaw Academy — study app, quiz trainer, rubric doctor, and unit test doctor for Scale AI evaluation work",
-      "category": "Educational applications",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/OpenClaw-Academy",
-      "previewUrl": null,
-      "repositories": [
-        "OpenClaw-Academy"
-      ],
-      "stack": [
-        "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "openclaw-experts",
-      "title": "OpenClaw Experts",
-      "description": "Public project; editorial description pending.",
-      "category": "Artificial intelligence and agentic engineering",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/OpenClaw-Experts",
-      "previewUrl": null,
-      "repositories": [
-        "OpenClaw-Experts"
-      ],
-      "stack": [
-        "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "openclaw-interactive",
-      "title": "OpenClaw Interactive",
-      "description": "Interactive reference guide for the OpenClaw LLM evaluation workflow — rubric builder, safety annotator, workflow tracker & more",
-      "category": "Artificial intelligence and agentic engineering",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/OpenClaw-Interactive",
-      "previewUrl": null,
-      "repositories": [
-        "OpenClaw-Interactive"
-      ],
-      "stack": [
-        "HTML"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
       "id": "payload-revealer",
       "title": "Payload Revealer",
-      "description": "Catches invisible Unicode instructions hidden in copied Slack, chat, and doc text",
+      "description": "Inspect copied text for invisible Unicode characters and review hidden text before using it in an AI workflow.",
       "category": "Cybersecurity",
       "status": null,
       "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/payload-revealer/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/payload-revealer.webp",
+          "alt": "Payload Revealer interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/payload-revealer",
-      "previewUrl": null,
       "repositories": [
         "payload-revealer"
       ],
       "stack": [
         "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "pie-charts",
-      "title": "Pie Charts",
-      "description": "Pie charts - Jeremy Nicholas Michael Trent Chase Haley Michaela",
-      "category": "Business and productivity",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/pie-charts",
-      "previewUrl": null,
-      "repositories": [
-        "pie-charts"
-      ],
-      "stack": [
-        "HTML"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "pixelforge",
-      "title": "Pixelforge",
-      "description": "Public project; editorial description pending.",
-      "category": "Business and productivity",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/pixelforge",
-      "previewUrl": null,
-      "repositories": [
-        "pixelforge"
-      ],
-      "stack": [
-        "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "pre-flight-checklist",
-      "title": "Pre Flight Checklist",
-      "description": "Public project; editorial description pending.",
-      "category": "Developer tools and DevOps",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/Pre-Flight_Checklist",
-      "previewUrl": null,
-      "repositories": [
-        "Pre-Flight_Checklist"
-      ],
-      "stack": [
-        "TypeScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "pride-game-jam-2026",
-      "title": "Pride Game Jam 2026",
-      "description": "Public project; editorial description pending.",
-      "category": "Games and interactive entertainment",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/pride-game-jam-2026",
-      "previewUrl": null,
-      "repositories": [
-        "pride-game-jam-2026"
-      ],
-      "stack": [
-        "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "project101",
-      "title": "Project101",
-      "description": "Public project; editorial description pending.",
-      "category": "Business and productivity",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/Project101",
-      "previewUrl": null,
-      "repositories": [
-        "Project101"
-      ],
-      "stack": [
-        "HTML"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "public-profile-finder",
-      "title": "Public Profile Finder",
-      "description": "An app to set your mind at ease",
-      "category": "Business and productivity",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/Public-Profile-Finder",
-      "previewUrl": null,
-      "repositories": [
-        "Public-Profile-Finder"
-      ],
-      "stack": [
-        "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "quality-trainer",
-      "title": "Quality Trainer",
-      "description": "Amber QA Tiering en_US",
-      "category": "Educational applications",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/Quality_Trainer",
-      "previewUrl": null,
-      "repositories": [
-        "Quality_Trainer"
-      ],
-      "stack": [
-        "HTML"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "quantum-command-52",
-      "title": "Quantum Command 52",
-      "description": "Public project; editorial description pending.",
-      "category": "Research and experimental technology",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/quantum-command-52",
-      "previewUrl": null,
-      "repositories": [
-        "quantum-command-52"
-      ],
-      "stack": [
-        "Python"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "restore-deleted-google-drive-pro",
-      "title": "Restore Deleted Google Drive Pro",
-      "description": "Bulk-restore everything in your Google Drive trash. Python + PowerShell friendly. OAuth browser flow, paginates through all trashed files.",
-      "category": "Business and productivity",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/Restore_Deleted_Google_Drive_Pro",
-      "previewUrl": null,
-      "repositories": [
-        "Restore_Deleted_Google_Drive_Pro"
-      ],
-      "stack": [
-        "TypeScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "reveal-suite",
-      "title": "Reveal Suite",
-      "description": "Runs the Unicode forensics sweep (payload-revealer) and a headless-browser CSS/HTML rendered-visibility sweep together, to catch both invisible-character and visually-hidden text tricks.",
-      "category": "Cybersecurity",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/reveal-suite",
-      "previewUrl": null,
-      "repositories": [
-        "reveal-suite"
-      ],
-      "stack": [
-        "Python"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
-    },
-    {
-      "id": "roseops-studio",
-      "title": "RoseOps Studio",
-      "description": "n8n-inspired workflow automation builder with a feminine devops twist. Drag-to-connect nodes, visual pipelines, and runbook automation.",
-      "category": "Developer tools and DevOps",
-      "status": null,
-      "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/RoseOps-Studio",
-      "previewUrl": null,
-      "repositories": [
-        "RoseOps-Studio"
-      ],
-      "stack": [
-        "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
       "id": "sea-drifter",
-      "title": "Sea Drifter",
-      "description": "Public project; editorial description pending.",
-      "category": "Business and productivity",
+      "title": "Pick: The Sunken Tale",
+      "description": "A choose-your-own-adventure mermaid story with branching endings, read-aloud narration and ocean facts woven into each scene.",
+      "category": "Games and interactive entertainment",
       "status": null,
       "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/sea-drifter/",
+      "previewLabel": "Play",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/sea-drifter.webp",
+          "alt": "Pick: The Sunken Tale interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/sea-drifter",
-      "previewUrl": null,
       "repositories": [
         "sea-drifter"
       ],
       "stack": [
         "HTML"
-      ],
+      ]
+    },
+    {
+      "id": "pie-charts",
+      "title": "Pie Charts",
+      "description": "A small data visualization project centered on pie-chart examples.",
+      "category": "Data analytics",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": null,
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [],
+      "lastMeaningfulUpdate": null,
       "milestones": [],
       "progress": null,
-      "ownerEstimatePercent": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/pie-charts",
+      "repositories": [
+        "pie-charts"
+      ],
+      "stack": [
+        "HTML"
+      ]
+    },
+    {
+      "id": "pixelforge",
+      "title": "PixelForge",
+      "description": "Play five browser arcade games and explore companion experiments for Pygame, Love2D, Defold and MonoGame.",
+      "category": "Games and interactive entertainment",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/pixelforge/",
+      "previewLabel": "Play",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/pixelforge.webp",
+          "alt": "PixelForge interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
       "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/pixelforge",
+      "repositories": [
+        "pixelforge"
+      ],
+      "stack": [
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "pre-flight-checklist",
+      "title": "Pre-Flight Checklist",
+      "description": "Developer tooling for inspecting feature flags and testing configuration overrides in browser applications.",
+      "category": "Developer tools and DevOps",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/Pre-Flight_Checklist/",
+      "previewLabel": "View project site",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/pre-flight-checklist.webp",
+          "alt": "Pre-Flight Checklist project site",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/Pre-Flight_Checklist",
+      "repositories": [
+        "Pre-Flight_Checklist"
+      ],
+      "stack": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "predictaops-pro-showcase",
+      "title": "PredictaOps Pro",
+      "description": "A predictive-maintenance product for reviewing machine-health signals and remaining-life estimates where the evidence supports them.",
+      "category": "Data analytics",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": null,
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
       "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/PredictaOps-Pro-Showcase",
+      "repositories": [
+        "PredictaOps-Pro-Showcase"
+      ],
+      "stack": []
+    },
+    {
+      "id": "pride-game-jam-2026",
+      "title": "Prism Playgrounds",
+      "description": "A family-friendly Pride game jam arcade with short activities including Parade Catch, Flag Builder and Kindness Match.",
+      "category": "Games and interactive entertainment",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/pride-game-jam-2026/",
+      "previewLabel": "Play",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/pride-game-jam-2026.webp",
+          "alt": "Prism Playgrounds interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/pride-game-jam-2026",
+      "repositories": [
+        "pride-game-jam-2026"
+      ],
+      "stack": [
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "project101",
+      "title": "Project 101",
+      "description": "An early project scaffold with a public landing page and a starting repository.",
+      "category": "Research and experimental technology",
+      "status": "Planning",
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/Project101/",
+      "previewLabel": "View project site",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/project101.webp",
+          "alt": "Project 101 project site",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/Project101",
+      "repositories": [
+        "Project101"
+      ],
+      "stack": [
+        "HTML"
+      ]
+    },
+    {
+      "id": "public-profile-finder",
+      "title": "Public Profile Finder",
+      "description": "Review candidate profiles against public clues such as names, handles and bio details in a browser workspace.",
+      "category": "Research and experimental technology",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/Public-Profile-Finder/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/public-profile-finder.webp",
+          "alt": "Public Profile Finder interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/Public-Profile-Finder",
+      "repositories": [
+        "Public-Profile-Finder"
+      ],
+      "stack": [
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "quantum-command-52",
+      "title": "Quantum Command 52",
+      "description": "A quantum computing lab for exploring Qiskit workflows and tracking experimental resources and runs.",
+      "category": "Research and experimental technology",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/quantum-command-52/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/quantum-command-52.webp",
+          "alt": "Quantum Command 52 interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/quantum-command-52",
+      "repositories": [
+        "quantum-command-52"
+      ],
+      "stack": [
+        "Python"
+      ]
+    },
+    {
+      "id": "reporoulette-studio",
+      "title": "RepoRoulette Studio",
+      "description": "A production workspace for turning demonstrations of real apps and games into short videos, with episode packaging, captions and a review queue.",
+      "category": "Media and creative applications",
+      "status": "In Development",
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": null,
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/reporoulette-studio.webp",
+          "alt": "RepoRoulette Studio creator sign-in screen",
+          "caption": "Creator Studio entry screen.",
+          "width": 1000,
+          "height": 648
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": null,
+      "repositories": [],
+      "stack": []
+    },
+    {
+      "id": "iai-research-genie",
+      "title": "Research Genie",
+      "description": "A research assistant for finding prior art, screening results and drafting candidate findings for review.",
+      "category": "Research and experimental technology",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": null,
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/IAI_RESEARCH_GENIE",
+      "repositories": [
+        "IAI_RESEARCH_GENIE"
+      ],
+      "stack": [
+        "Python"
+      ]
+    },
+    {
+      "id": "reveal-suite",
+      "title": "Reveal Suite",
+      "description": "Combine a Unicode text inspection pass with a rendered-page review to flag hard-to-see characters and hidden page text.",
+      "category": "Cybersecurity",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/reveal-suite/",
+      "previewLabel": "View project site",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/reveal-suite",
+      "repositories": [
+        "reveal-suite"
+      ],
+      "stack": [
+        "Python"
+      ]
+    },
+    {
+      "id": "roseops-studio",
+      "title": "RoseOps Studio",
+      "description": "Build visual automation flows by connecting nodes and organizing repeatable runbooks in a browser workspace.",
+      "category": "Developer tools and DevOps",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/RoseOps-Studio/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/roseops-studio.webp",
+          "alt": "RoseOps Studio interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/RoseOps-Studio",
+      "repositories": [
+        "RoseOps-Studio"
+      ],
+      "stack": [
+        "JavaScript"
+      ]
     },
     {
       "id": "selection-improvement-experts",
       "title": "Selection Improvement Experts",
-      "description": "Public project; editorial description pending.",
+      "description": "Draft, check and package technical task submissions in a workspace with structured review tools.",
       "category": "Business and productivity",
       "status": null,
       "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/selection-improvement-experts/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/selection-improvement-experts.webp",
+          "alt": "Selection Improvement Experts interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/selection-improvement-experts",
-      "previewUrl": null,
       "repositories": [
         "selection-improvement-experts"
       ],
       "stack": [
         "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
       "id": "slicer-forge",
       "title": "Slicer Forge",
-      "description": "3D Slicer extension: batch ingest, de-identify, QC, and import DICOM via the dicom-forge pipeline",
+      "description": "A 3D Slicer extension for bringing batches of DICOM data through intake, de-identification and quality checks before import.",
       "category": "3D modeling and cinematic production",
       "status": null,
       "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/slicer-forge/",
+      "previewLabel": "View project site",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/slicer-forge.webp",
+          "alt": "Slicer Forge project site",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/slicer-forge",
-      "previewUrl": null,
       "repositories": [
         "slicer-forge"
       ],
       "stack": [
         "Python"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
       "id": "solar-planets",
       "title": "Solar Planets",
-      "description": "Cinematic 3D solar system in the browser — real planets, living orbits, enterprise observatory UI",
-      "category": "3D modeling and cinematic production",
+      "description": "Explore planets and their orbits in an interactive 3D solar system presented as a browser observatory.",
+      "category": "Educational applications",
       "status": null,
       "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/solar-planets/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/solar-planets.webp",
+          "alt": "Solar Planets interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/solar-planets",
-      "previewUrl": null,
       "repositories": [
         "solar-planets"
       ],
       "stack": [
         "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
       "id": "solitaire",
       "title": "Solitaire",
-      "description": "Public project; editorial description pending.",
+      "description": "Play classic Klondike solitaire in a lightweight browser game.",
       "category": "Games and interactive entertainment",
       "status": null,
       "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/Solitaire/",
+      "previewLabel": "Play",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/solitaire.webp",
+          "alt": "Solitaire interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/Solitaire",
-      "previewUrl": null,
       "repositories": [
         "Solitaire"
       ],
       "stack": [
         "CSS"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
       "id": "spectrum",
       "title": "Spectrum",
-      "description": "Bring color back to a world of gray — a Pride-themed game for the June Solstice Game Jam 2026. Single-file HTML5 Canvas.",
+      "description": "Restore color to a gray world in a Pride-themed Canvas game made for the June Solstice Game Jam.",
       "category": "Games and interactive entertainment",
       "status": null,
       "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/Spectrum/",
+      "previewLabel": "Play",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/spectrum.webp",
+          "alt": "Spectrum interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/Spectrum",
-      "previewUrl": null,
       "repositories": [
         "Spectrum"
       ],
       "stack": [
         "HTML"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
       "id": "sporelight",
       "title": "Sporelight",
-      "description": "Public project; editorial description pending.",
-      "category": "Business and productivity",
+      "description": "Plant luminous mushrooms and other plants, watch them grow and interact with them in a relaxed browser sandbox.",
+      "category": "Games and interactive entertainment",
       "status": null,
       "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/Sporelight/",
+      "previewLabel": "Play",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/sporelight.webp",
+          "alt": "Sporelight interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/Sporelight",
-      "previewUrl": null,
       "repositories": [
         "Sporelight"
       ],
       "stack": [
         "HTML"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
       "id": "texas-holdem-arcade",
-      "title": "Texas Holdem Arcade",
-      "description": "Retro arcade-style Texas Hold'em poker - play vs 3 bots in your browser",
+      "title": "Texas Holdâ€™em Arcade",
+      "description": "Play arcade-style Texas Holdâ€™em against three computer opponents in a browser.",
       "category": "Games and interactive entertainment",
       "status": null,
       "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/texas-holdem-arcade/",
+      "previewLabel": "Play",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/texas-holdem-arcade.webp",
+          "alt": "Texas Holdâ€™em Arcade interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/texas-holdem-arcade",
-      "previewUrl": null,
       "repositories": [
         "texas-holdem-arcade"
       ],
       "stack": [
         "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
       "id": "the-atelier",
       "title": "The Atelier",
-      "description": "Public project; editorial description pending.",
+      "description": "Develop story openings, characters, worlds and visual directions in a browser-based creative workshop.",
       "category": "Media and creative applications",
       "status": null,
       "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/The-Atelier/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/the-atelier.webp",
+          "alt": "The Atelier interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/The-Atelier",
-      "previewUrl": null,
       "repositories": [
         "The-Atelier"
       ],
       "stack": [
         "HTML"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
-      "id": "the-upside-down-angel",
-      "title": "THE UPSIDE DOWN ANGEL",
-      "description": "Public project; editorial description pending.",
-      "category": "Business and productivity",
+      "id": "ocean-slots",
+      "title": "Tide & Treasure Slots",
+      "description": "Spin sea-themed reels in a browser slot game inspired by underwater treasure.",
+      "category": "Games and interactive entertainment",
       "status": null,
       "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/THE_UPSIDE_DOWN_ANGEL",
-      "previewUrl": null,
-      "repositories": [
-        "THE_UPSIDE_DOWN_ANGEL"
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/ocean-slots/",
+      "previewLabel": "Play",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/ocean-slots.webp",
+          "alt": "Tide & Treasure Slots interface",
+          "width": 1000,
+          "height": 625
+        }
       ],
-      "stack": [
-        "JavaScript"
-      ],
+      "lastMeaningfulUpdate": null,
       "milestones": [],
       "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/ocean-slots",
+      "repositories": [
+        "ocean-slots"
+      ],
+      "stack": [
+        "HTML"
+      ]
     },
     {
       "id": "time-tracker",
       "title": "Time Tracker",
-      "description": "Clock in/clock out desktop app to track freelance work sessions",
+      "description": "Clock in and out of freelance work sessions and review where your time went in a desktop time tracker.",
       "category": "Business and productivity",
       "status": null,
       "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/time-tracker/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/time-tracker.webp",
+          "alt": "Time Tracker interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/time-tracker",
-      "previewUrl": null,
       "repositories": [
         "time-tracker"
       ],
       "stack": [
         "Python"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
       "id": "vaultline",
       "title": "Vaultline",
-      "description": "AI training media governance — provenance, QC, compliance, releases for voice/video training data",
-      "category": "Cybersecurity",
+      "description": "Organize provenance, quality checks, usage rights and releases for voice and video data used in AI training.",
+      "category": "Data analytics",
       "status": null,
       "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/Vaultline/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/vaultline.webp",
+          "alt": "Vaultline interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/Vaultline",
-      "previewUrl": null,
       "repositories": [
         "Vaultline"
       ],
       "stack": [
         "Python"
+      ]
+    },
+    {
+      "id": "vibe-coding-platform",
+      "title": "Vibe Coding Platform",
+      "description": "A prompt-to-app workspace that generates applications in a sandbox and pairs a live preview with editable files and command logs.",
+      "category": "Developer tools and DevOps",
+      "status": null,
+      "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://vibe-coding-platform-seven-murex-42.vercel.app/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/vibe-coding-platform.webp",
+          "alt": "Vibe Coding Platform interface",
+          "width": 1000,
+          "height": 625
+        }
       ],
+      "lastMeaningfulUpdate": null,
       "milestones": [],
       "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/vibe-coding-platform",
+      "repositories": [
+        "vibe-coding-platform"
+      ],
+      "stack": [
+        "TypeScript"
+      ]
     },
     {
       "id": "vibecut-studio",
-      "title": "Vibecut Studio",
-      "description": "AI media production studio combining video editing, music sequencing, voice cleanup, captions, approvals, and exports.",
+      "title": "VibeCut Studio",
+      "description": "A media production workspace for video editing, music sequencing, voice cleanup, captions and export approvals.",
       "category": "Media and creative applications",
       "status": null,
       "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/vibecut-studio/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/vibecut-studio.webp",
+          "alt": "VibeCut Studio interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/vibecut-studio",
-      "previewUrl": null,
       "repositories": [
         "vibecut-studio"
       ],
       "stack": [
         "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
       "id": "voltline",
       "title": "Voltline",
-      "description": "Browser SPICE you can share with a link — Ngspice-WASM circuit simulation in the tab, cloud layer for save/history/team libraries. Production scaffold.",
-      "category": "Business and productivity",
+      "description": "A browser circuit simulator built around Ngspice WebAssembly, with a project scaffold for saved designs, history and shared libraries.",
+      "category": "Developer tools and DevOps",
       "status": null,
       "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/voltline",
+      "featureLabel": null,
       "previewUrl": null,
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/voltline",
       "repositories": [
         "voltline"
       ],
       "stack": [
         "TypeScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
       "id": "warehouse-annotator",
       "title": "Warehouse Annotator",
-      "description": "Public project; editorial description pending.",
-      "category": "Business and productivity",
+      "description": "Review warehouse images and captions with a structured checklist for scene details and annotation feedback.",
+      "category": "Data analytics",
       "status": "Archived",
       "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/Warehouse-Annotator/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/warehouse-annotator.webp",
+          "alt": "Warehouse Annotator interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/Warehouse-Annotator",
-      "previewUrl": null,
       "repositories": [
         "Warehouse-Annotator"
       ],
       "stack": [
         "JavaScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
       "id": "warehouse-caption-checker",
       "title": "Warehouse Caption Checker",
-      "description": "Public project; editorial description pending.",
-      "category": "Media and creative applications",
+      "description": "Check warehouse captions for visible details, completeness and accuracy in a dedicated review interface.",
+      "category": "Data analytics",
       "status": "Archived",
       "featured": false,
-      "sourceUrl": "https://github.com/DaCameraGirl/Warehouse-Caption-Checker",
+      "featureLabel": null,
       "previewUrl": null,
+      "previewLabel": null,
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/warehouse-caption-checker.webp",
+          "alt": "Warehouse Caption Checker with caption type, duration and review inputs",
+          "caption": "Local build of the caption checker.",
+          "width": 1000,
+          "height": 648
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
+      "sourceUrl": "https://github.com/DaCameraGirl/Warehouse-Caption-Checker",
       "repositories": [
         "Warehouse-Caption-Checker"
       ],
       "stack": [
         "TypeScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
       "id": "work-hours-tracker",
       "title": "Work Hours Tracker",
-      "description": "Pretty offline work hours tracker – log by task ID & project, color-coded, export to Google Sheets",
-      "category": "Developer tools and DevOps",
+      "description": "Track work hours by project and task ID, review totals and export records for spreadsheet use.",
+      "category": "Business and productivity",
       "status": null,
       "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/work-hours-tracker/",
+      "previewLabel": "Open",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/work-hours-tracker.webp",
+          "alt": "Work Hours Tracker interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/work-hours-tracker",
-      "previewUrl": null,
       "repositories": [
         "work-hours-tracker"
       ],
       "stack": [
         "HTML"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     },
     {
       "id": "worldcraft",
       "title": "Worldcraft",
-      "description": "Turn a one-line concept into a structured game design document — environments, characters, mechanics, quests, lore, assets. LLM-backed with procedural fallback.",
+      "description": "Expand a game idea into a structured design document covering worlds, characters, mechanics, quests and assets.",
       "category": "Games and interactive entertainment",
       "status": null,
       "featured": false,
+      "featureLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/Worldcraft/",
+      "previewLabel": "Play",
+      "secondaryLinks": [],
+      "aliases": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/worldcraft.webp",
+          "alt": "Worldcraft interface",
+          "width": 1000,
+          "height": 625
+        }
+      ],
+      "lastMeaningfulUpdate": null,
+      "milestones": [],
+      "progress": null,
+      "milestoneScope": null,
       "sourceUrl": "https://github.com/DaCameraGirl/Worldcraft",
-      "previewUrl": null,
       "repositories": [
         "Worldcraft"
       ],
       "stack": [
         "TypeScript"
-      ],
-      "milestones": [],
-      "progress": null,
-      "ownerEstimatePercent": null,
-      "lastMeaningfulUpdate": null,
-      "media": [],
-      "videoUrl": null,
-      "visibility": "public"
+      ]
     }
-  ]
+  ],
+  "videos": []
 }
