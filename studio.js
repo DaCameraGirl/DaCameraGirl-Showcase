@@ -69,7 +69,11 @@ function actions(product, isDetail = false) {
   }
   if (isDetail) for (const item of product.secondaryLinks) group.append(link(item.label + ' ↗', item.url));
   if (isDetail && product.sourceUrl) group.append(link('View on GitHub ↗', product.sourceUrl));
-  if (!isDetail) group.append(link('Project details', detailHref(product), product.previewUrl ? '' : 'studio-primary'));
+  if (!isDetail) {
+    const details = link('Project details', detailHref(product), product.previewUrl ? '' : 'studio-primary');
+    details.setAttribute('aria-label', `Project details — ${product.title}`);
+    group.append(details);
+  }
   return group;
 }
 
@@ -183,6 +187,7 @@ function watchSection(videos) {
     player.controls = true;
     player.preload = 'none';
     player.playsInline = true;
+    if (video.captionsUrl) player.crossOrigin = 'anonymous';
     player.src = video.url;
     player.setAttribute('aria-label', video.title);
     if (video.poster) player.poster = video.poster;

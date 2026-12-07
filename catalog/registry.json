@@ -344,7 +344,7 @@
     },
     "All_In_1_Arcade": {
       "title": "All-in-One Arcade",
-      "description": "A browser collection of solitaire variants, including Klondike and the ocean-themed Tri-Peaks board.",
+      "description": "An arcade-style solitaire collection project centered on Klondike and ocean-themed Tri-Peaks.",
       "category": "Games and interactive entertainment"
     },
     "angel-gates": {
@@ -482,7 +482,7 @@
     },
     "holdem-arcade": {
       "title": "Holdâ€™em Arcade",
-      "description": "A Texas Holdâ€™em poker game built for a retro arcade setting.",
+      "description": "A standalone Texas Hold’em arcade project for cabinet-style poker play.",
       "category": "Games and interactive entertainment"
     },
     "hydra-evaluator-app": {
@@ -561,7 +561,20 @@
     "latent-observatory": {
       "title": "Latent Observatory",
       "description": "Explore the geometry of neural network embeddings in an interactive 3D visualization built around ParaView and vtk.js.",
-      "category": "Research and experimental technology"
+      "category": "Research and experimental technology",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/latent-observatory.webp",
+          "alt": "Latent Observatory embedding visualization with an interactive 3D point field",
+          "width": 1000,
+          "height": 648,
+          "approved": true,
+          "caption": "The observatory visualizes relationships between concepts."
+        }
+      ],
+      "previewUrl": "https://dacameragirl.github.io/latent-observatory/",
+      "previewLabel": "Open the observatory"
     },
     "launchpad": {
       "title": "Angelaâ€™s Launchpad",
@@ -1129,8 +1142,20 @@
     },
     "voltline": {
       "title": "Voltline",
-      "description": "A browser circuit simulator built around Ngspice WebAssembly, with a project scaffold for saved designs, history and shared libraries.",
-      "category": "Developer tools and DevOps"
+      "description": "A browser-based SPICE project with an editor scaffold for schematics, netlists and waveforms. The Ngspice simulation engine and shared project features are planned.",
+      "category": "Developer tools and DevOps",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/voltline.webp",
+          "alt": "Voltline editor scaffold with canvas, netlist and results panes",
+          "width": 1000,
+          "height": 648,
+          "approved": true,
+          "caption": "Local editor scaffold. Circuit simulation is planned."
+        }
+      ],
+      "status": "In Development"
     },
     "Warehouse-Annotator": {
       "title": "Warehouse Annotator",

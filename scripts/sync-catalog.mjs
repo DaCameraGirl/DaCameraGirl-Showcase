@@ -61,9 +61,8 @@ function productFields(item, name) {
 }
 
 function approvedVideos(items = []) {
-  const excludedProjects = new Set(['spades-online', 'spades-online-showcase']);
   return items.filter(item => item.approval === 'public-release-approved' && !item.hold &&
-    item.projectId && !excludedProjects.has(item.projectId)).map(item => {
+    item.projectId && !/^spades-online(?:-|$)/.test(slug(item.projectId))).map(item => {
     if (!item.title?.trim() || !item.description?.trim() || !item.url || (!item.captionsUrl && !item.transcript?.trim())) {
       throw new Error('Approved videos need a public URL and an accessible captions file or transcript');
     }

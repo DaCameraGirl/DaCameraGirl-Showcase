@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:41:28.432Z",
+  "generatedAt": "2026-12-07T14:47:46.278Z",
   "discoveredRepositories": 102,
   "excludedRepositoryCount": 20,
   "groupedRepositoryCount": 8,
@@ -326,7 +326,7 @@
     {
       "id": "all-in-1-arcade",
       "title": "All-in-One Arcade",
-      "description": "A browser collection of solitaire variants, including Klondike and the ocean-themed Tri-Peaks board.",
+      "description": "An arcade-style solitaire collection project centered on Klondike and ocean-themed Tri-Peaks.",
       "category": "Games and interactive entertainment",
       "status": null,
       "featured": false,
@@ -1049,7 +1049,7 @@
     {
       "id": "holdem-arcade",
       "title": "Holdâ€™em Arcade",
-      "description": "A Texas Holdâ€™em poker game built for a retro arcade setting.",
+      "description": "A standalone Texas Hold’em arcade project for cabinet-style poker play.",
       "category": "Games and interactive entertainment",
       "status": null,
       "featured": false,
@@ -1209,11 +1209,20 @@
       "status": null,
       "featured": false,
       "featureLabel": null,
-      "previewUrl": null,
-      "previewLabel": null,
+      "previewUrl": "https://dacameragirl.github.io/latent-observatory/",
+      "previewLabel": "Open the observatory",
       "secondaryLinks": [],
       "aliases": [],
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/latent-observatory.webp",
+          "alt": "Latent Observatory embedding visualization with an interactive 3D point field",
+          "caption": "The observatory visualizes relationships between concepts.",
+          "width": 1000,
+          "height": 648
+        }
+      ],
       "lastMeaningfulUpdate": null,
       "milestones": [],
       "progress": null,
@@ -2579,16 +2588,25 @@
     {
       "id": "voltline",
       "title": "Voltline",
-      "description": "A browser circuit simulator built around Ngspice WebAssembly, with a project scaffold for saved designs, history and shared libraries.",
+      "description": "A browser-based SPICE project with an editor scaffold for schematics, netlists and waveforms. The Ngspice simulation engine and shared project features are planned.",
       "category": "Developer tools and DevOps",
-      "status": null,
+      "status": "In Development",
       "featured": false,
       "featureLabel": null,
       "previewUrl": null,
       "previewLabel": null,
       "secondaryLinks": [],
       "aliases": [],
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/voltline.webp",
+          "alt": "Voltline editor scaffold with canvas, netlist and results panes",
+          "caption": "Local editor scaffold. Circuit simulation is planned.",
+          "width": 1000,
+          "height": 648
+        }
+      ],
       "lastMeaningfulUpdate": null,
       "milestones": [],
       "progress": null,
