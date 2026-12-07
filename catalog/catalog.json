@@ -690,7 +690,17 @@
       "progress": null,
       "ownerEstimatePercent": null,
       "lastMeaningfulUpdate": null,
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/deckflowweb.webp",
+          "alt": "DeckFlow Web teaching build with two waveforms, cue points, loops and a mixer",
+          "caption": "Original screenshot from the public DeckFlow Web repository.",
+          "width": 1240,
+          "height": 805,
+          "approved": true
+        }
+      ],
       "videoUrl": null,
       "visibility": "public"
     },
@@ -713,7 +723,17 @@
       "progress": null,
       "ownerEstimatePercent": null,
       "lastMeaningfulUpdate": null,
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/dicom-forge.webp",
+          "alt": "DICOM Forge public documentation with CLI installation and a workflow tour",
+          "caption": "Public documentation for the research imaging CLI.",
+          "width": 1240,
+          "height": 820,
+          "approved": true
+        }
+      ],
       "videoUrl": null,
       "visibility": "public"
     },
@@ -1010,7 +1030,17 @@
       "progress": null,
       "ownerEstimatePercent": null,
       "lastMeaningfulUpdate": null,
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/libre-design-workspace.webp",
+          "alt": "Libre Design Workspace project page introducing the Circuit Notebook",
+          "caption": "Public project documentation.",
+          "width": 1240,
+          "height": 820,
+          "approved": true
+        }
+      ],
       "videoUrl": null,
       "visibility": "public"
     },
@@ -1033,7 +1063,17 @@
       "progress": null,
       "ownerEstimatePercent": null,
       "lastMeaningfulUpdate": null,
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/license-zapper.webp",
+          "alt": "License Zapper public project page showing its shell quickstart",
+          "caption": "Public project page and documented dry-run workflow.",
+          "width": 1240,
+          "height": 820,
+          "approved": true
+        }
+      ],
       "videoUrl": null,
       "visibility": "public"
     },
@@ -1493,7 +1533,17 @@
       "progress": null,
       "ownerEstimatePercent": null,
       "lastMeaningfulUpdate": null,
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/projects/reveal-suite.webp",
+          "alt": "Reveal Suite public overview of its Unicode and rendered-page checks",
+          "caption": "Public project documentation.",
+          "width": 1240,
+          "height": 820,
+          "approved": true
+        }
+      ],
       "videoUrl": null,
       "visibility": "public"
     },

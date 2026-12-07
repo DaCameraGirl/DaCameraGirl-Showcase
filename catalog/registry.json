@@ -45,7 +45,12 @@
     "passport-solitaire": {"title":"Passport Solitaire","category":"Games and interactive entertainment","featured":true},
     "my-Job_Assistant": {"title":"My Job Assistant","category":"Business and productivity","featured":true},
     "PredictaOps-Pro-Showcase": {"title":"PredictaOps Pro","category":"Data analytics","featured":true},
-    "vibe-coding-platform": {"title":"Vibe Coding Platform","category":"Developer tools and DevOps","featured":true}
+    "vibe-coding-platform": {"title":"Vibe Coding Platform","category":"Developer tools and DevOps","featured":true},
+    "DeckFlowWeb": {"media":[{"type":"image","src":"assets/projects/deckflowweb.webp","alt":"DeckFlow Web teaching build with two waveforms, cue points, loops and a mixer","caption":"Original screenshot from the public DeckFlow Web repository.","width":1240,"height":805,"approved":true}]},
+    "dicom-forge": {"media":[{"type":"image","src":"assets/projects/dicom-forge.webp","alt":"DICOM Forge public documentation with CLI installation and a workflow tour","caption":"Public documentation for the research imaging CLI.","width":1240,"height":820,"approved":true}]},
+    "libre-design-workspace": {"media":[{"type":"image","src":"assets/projects/libre-design-workspace.webp","alt":"Libre Design Workspace project page introducing the Circuit Notebook","caption":"Public project documentation.","width":1240,"height":820,"approved":true}]},
+    "license-zapper": {"media":[{"type":"image","src":"assets/projects/license-zapper.webp","alt":"License Zapper public project page showing its shell quickstart","caption":"Public project page and documented dry-run workflow.","width":1240,"height":820,"approved":true}]},
+    "reveal-suite": {"media":[{"type":"image","src":"assets/projects/reveal-suite.webp","alt":"Reveal Suite public overview of its Unicode and rendered-page checks","caption":"Public project documentation.","width":1240,"height":820,"approved":true}]}
   },
   "curatedProducts": [
     {"id":"music-mash-lab","title":"Music Mash Lab","description":"Mix musical styles, sounds and moods to explore new track ideas.","category":"Media and creative applications","previewUrl":"https://music-mash-lab.onrender.com/","media":[{"type":"image","src":"assets/music-screenshot.jpg","alt":"Music Mash Lab home screen inviting visitors to make a song","approved":true}]},
