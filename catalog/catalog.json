@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T16:20:39.680Z",
-  "discoveredRepositories": 102,
+  "generatedAt": "2026-12-12T02:28:40.989Z",
+  "discoveredRepositories": 103,
   "excludedRepositoryCount": 19,
   "groupedRepositoryCount": 8,
   "products": [
@@ -1111,6 +1111,29 @@
       "previewUrl": null,
       "repositories": [
         "LostLittleGirl"
+      ],
+      "stack": [
+        "JavaScript"
+      ],
+      "milestones": [],
+      "progress": null,
+      "ownerEstimatePercent": null,
+      "lastMeaningfulUpdate": null,
+      "media": [],
+      "videoUrl": null,
+      "visibility": "public"
+    },
+    {
+      "id": "mariselasmarket",
+      "title": "MariselasMarket",
+      "description": "Family meal planning, pantry-aware grocery lists, and careful price comparisons.",
+      "category": "Business and productivity",
+      "status": null,
+      "featured": false,
+      "sourceUrl": "https://github.com/DaCameraGirl/MariselasMarket",
+      "previewUrl": null,
+      "repositories": [
+        "MariselasMarket"
       ],
       "stack": [
         "JavaScript"
