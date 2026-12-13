@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T02:28:40.989Z",
-  "discoveredRepositories": 103,
+  "generatedAt": "2026-12-13T01:10:04.332Z",
+  "discoveredRepositories": 104,
   "excludedRepositoryCount": 19,
   "groupedRepositoryCount": 8,
   "products": [
@@ -1998,6 +1998,29 @@
       ],
       "stack": [
         "TypeScript"
+      ],
+      "milestones": [],
+      "progress": null,
+      "ownerEstimatePercent": null,
+      "lastMeaningfulUpdate": null,
+      "media": [],
+      "videoUrl": null,
+      "visibility": "public"
+    },
+    {
+      "id": "year-in-review-2026",
+      "title": "Year In Review 2026",
+      "description": "My 2026 year in review, Spotify Wrapped style",
+      "category": "Business and productivity",
+      "status": null,
+      "featured": false,
+      "sourceUrl": "https://github.com/DaCameraGirl/Year-In-Review-2026",
+      "previewUrl": null,
+      "repositories": [
+        "Year-In-Review-2026"
+      ],
+      "stack": [
+        "HTML"
       ],
       "milestones": [],
       "progress": null,
