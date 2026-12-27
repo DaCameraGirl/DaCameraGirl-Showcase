@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T18:55:51.496Z",
-  "discoveredRepositories": 105,
+  "generatedAt": "2026-12-27T16:10:02.916Z",
+  "discoveredRepositories": 106,
   "excludedRepositoryCount": 19,
   "groupedRepositoryCount": 8,
   "products": [
@@ -1607,6 +1607,29 @@
       ],
       "stack": [
         "JavaScript"
+      ],
+      "milestones": [],
+      "progress": null,
+      "ownerEstimatePercent": null,
+      "lastMeaningfulUpdate": null,
+      "media": [],
+      "videoUrl": null,
+      "visibility": "public"
+    },
+    {
+      "id": "santaops",
+      "title": "SantaOps",
+      "description": "SantaOps: North Pole Intelligence Command Center - multi-agent ops with shared Meko context (ContextCon)",
+      "category": "Artificial intelligence and agentic engineering",
+      "status": null,
+      "featured": false,
+      "sourceUrl": "https://github.com/DaCameraGirl/SantaOps",
+      "previewUrl": null,
+      "repositories": [
+        "SantaOps"
+      ],
+      "stack": [
+        "TypeScript"
       ],
       "milestones": [],
       "progress": null,
