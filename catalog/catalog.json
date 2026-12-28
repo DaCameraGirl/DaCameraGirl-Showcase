@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:10:02.916Z",
-  "discoveredRepositories": 106,
+  "generatedAt": "2026-12-28T20:00:09.131Z",
+  "discoveredRepositories": 109,
   "excludedRepositoryCount": 19,
   "groupedRepositoryCount": 8,
   "products": [
@@ -626,6 +626,29 @@
       "visibility": "public"
     },
     {
+      "id": "century-in-review",
+      "title": "Century In Review",
+      "description": "Century in Review 1926-2026: From Survival to Silicon (compiled site build)",
+      "category": "Business and productivity",
+      "status": null,
+      "featured": false,
+      "sourceUrl": "https://github.com/DaCameraGirl/century-in-review",
+      "previewUrl": null,
+      "repositories": [
+        "century-in-review"
+      ],
+      "stack": [
+        "HTML"
+      ],
+      "milestones": [],
+      "progress": null,
+      "ownerEstimatePercent": null,
+      "lastMeaningfulUpdate": null,
+      "media": [],
+      "videoUrl": null,
+      "visibility": "public"
+    },
+    {
       "id": "chloe-on-a-pedastal",
       "title": "Chloe On A Pedastal",
       "description": "Public project; editorial description pending.",
@@ -682,6 +705,29 @@
       "previewUrl": null,
       "repositories": [
         "DaCameraGirl-2026-Documentary"
+      ],
+      "stack": [
+        "HTML"
+      ],
+      "milestones": [],
+      "progress": null,
+      "ownerEstimatePercent": null,
+      "lastMeaningfulUpdate": null,
+      "media": [],
+      "videoUrl": null,
+      "visibility": "public"
+    },
+    {
+      "id": "dacameragirlstudios",
+      "title": "DaCameraGirlStudios",
+      "description": "Website of DaCameraGirl Software Studios (dacameragirlstudios.com)",
+      "category": "Mobile applications",
+      "status": null,
+      "featured": false,
+      "sourceUrl": "https://github.com/DaCameraGirl/DaCameraGirlStudios",
+      "previewUrl": null,
+      "repositories": [
+        "DaCameraGirlStudios"
       ],
       "stack": [
         "HTML"
@@ -1230,6 +1276,27 @@
       "stack": [
         "HTML"
       ],
+      "milestones": [],
+      "progress": null,
+      "ownerEstimatePercent": null,
+      "lastMeaningfulUpdate": null,
+      "media": [],
+      "videoUrl": null,
+      "visibility": "public"
+    },
+    {
+      "id": "museum-of-human-achievement",
+      "title": "Museum Of Human Achievement",
+      "description": "Museum of Human Achievement by DaCameraGirl Studios: public distribution build (finished site assets only)",
+      "category": "Mobile applications",
+      "status": null,
+      "featured": false,
+      "sourceUrl": "https://github.com/DaCameraGirl/museum-of-human-achievement",
+      "previewUrl": null,
+      "repositories": [
+        "museum-of-human-achievement"
+      ],
+      "stack": [],
       "milestones": [],
       "progress": null,
       "ownerEstimatePercent": null,
