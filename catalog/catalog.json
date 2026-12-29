@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T20:00:09.131Z",
-  "discoveredRepositories": 109,
+  "generatedAt": "2026-12-29T17:15:03.082Z",
+  "discoveredRepositories": 111,
   "excludedRepositoryCount": 19,
   "groupedRepositoryCount": 8,
   "products": [
@@ -886,6 +886,52 @@
       "previewUrl": null,
       "repositories": [
         "gatekeeper"
+      ],
+      "stack": [
+        "JavaScript"
+      ],
+      "milestones": [],
+      "progress": null,
+      "ownerEstimatePercent": null,
+      "lastMeaningfulUpdate": null,
+      "media": [],
+      "videoUrl": null,
+      "visibility": "public"
+    },
+    {
+      "id": "glb-factory-showcase",
+      "title": "GLB Factory Showcase",
+      "description": "Public showcase and promotional overview for GLB Factory, a proprietary DaCameraGirl Studios 3D character and creature studio.",
+      "category": "Mobile applications",
+      "status": null,
+      "featured": false,
+      "sourceUrl": "https://github.com/DaCameraGirl/GLB-Factory-Showcase",
+      "previewUrl": null,
+      "repositories": [
+        "GLB-Factory-Showcase"
+      ],
+      "stack": [
+        "HTML"
+      ],
+      "milestones": [],
+      "progress": null,
+      "ownerEstimatePercent": null,
+      "lastMeaningfulUpdate": null,
+      "media": [],
+      "videoUrl": null,
+      "visibility": "public"
+    },
+    {
+      "id": "handshake-fitcheck",
+      "title": "Handshake FitCheck",
+      "description": "Public project; editorial description pending.",
+      "category": "Business and productivity",
+      "status": null,
+      "featured": false,
+      "sourceUrl": "https://github.com/DaCameraGirl/Handshake-FitCheck",
+      "previewUrl": null,
+      "repositories": [
+        "Handshake-FitCheck"
       ],
       "stack": [
         "JavaScript"
